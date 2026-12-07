@@ -1,0 +1,106 @@
+{
+ "activateSubscriber": {
+  "description": "Activates status of specified subscriber.",
+  "summary": "Activate Subscriber."
+ },
+ "deactivateSubscriber": {
+  "description": "Deactivates specified subscriber.",
+  "summary": "Deactivate Subscriber."
+ },
+ "deleteSubscriberSession": {
+  "description": "Deletes session for the specified subscriber.",
+  "summary": "Delete Session"
+ },
+ "deleteSubscriberTag": {
+  "description": "Deletes a tag from the specified subscriber.",
+  "summary": "Delete Subscriber Tag."
+ },
+ "disableTermination": {
+  "description": "Disables termination of specified subscriber.",
+  "summary": "Disable Termination of Subscriber."
+ },
+ "enableTermination": {
+  "description": "Enables termination of specified subscriber.",
+  "summary": "Enable Termination of Subscriber."
+ },
+ "getDataFromSubscriber": {
+  "description": "Returns a list of data entries sent to Harvest Data from a subscriber that match certain criteria. If the total number of data entries does not fit in one page, a URL for accessing the next page is returned in the `link` header of the response.",
+  "summary": "Get data sent from a subscriber to Harvest Data."
+ },
+ "getGroup": {
+  "description": "Returns the group specified by the group ID.",
+  "summary": "Get Group"
+ },
+ "getSubscriber": {
+  "description": "Returns information about the specified subscriber.",
+  "summary": "Get Subscriber."
+ },
+ "listSessionEvents": {
+  "description": "Returns the event history of session creation/modification/disconnection on the specified subscriber in the last 32 days. If the total number of events does not fit in one page, a URL for accessing the next page is returned in the `link` header of the response.",
+  "summary": "List Session Events."
+ },
+ "putBundles": {
+  "description": "Sets bundles to the specified subscriber.",
+  "summary": "Set Bundles to Subscriber."
+ },
+ "putSubscriberTags": {
+  "description": "Inserts/updates tags for the specified subscriber.",
+  "summary": "Bulk Insert or Update Subscriber Tags."
+ },
+ "registerSubscriber": {
+  "description": "Registers a subscriber.",
+  "summary": "Register Subscriber."
+ },
+ "reportLocalInfo": {
+  "description": "Triggers Subscriber to report SIM local info.",
+  "summary": "Triggers Subscriber to report SIM local info."
+ },
+ "sendSms": {
+  "description": "Send SMS to the specified subscriber.",
+  "summary": "Send SMS to Subscriber"
+ },
+ "setExpiryTime": {
+  "description": "Updates expiry time of specified subscriber.",
+  "summary": "Update Expiry Time of Subscriber."
+ },
+ "setGroup": {
+  "description": "Adds a SIM to a SIM group.",
+  "summary": "Adds a SIM to a SIM group"
+ },
+ "setImeiLock": {
+  "description": "Set IMEI that the subscriber should be locked to.",
+  "summary": "Set IMEI lock configuration for Subscriber."
+ },
+ "setSubscriberToStandby": {
+  "description": "Set the specified subscriber to standby mode.",
+  "summary": "Set Subscriber to standby mode."
+ },
+ "subscriberDownlinkPingToUserEquipment": {
+  "description": "Send ICMP ping requests to a subscriber.",
+  "summary": "Send ping requests to a subscriber."
+ },
+ "suspendSubscriber": {
+  "description": "Suspends the specified subscriber.",
+  "summary": "Suspend Subscriber."
+ },
+ "terminateSubscriber": {
+  "description": "Terminates the specified subscriber",
+  "summary": "Terminate Subscriber."
+ },
+ "unsetExpiryTime": {
+  "description": "Deletes expiry time of specified subscriber and changes it to indefinite.",
+  "summary": "Delete Expiry Time of Subscriber."
+ },
+ "unsetGroup": {
+  "description": "Removes a SIM from a SIM group.",
+  "summary": "Removes a SIM from a SIM group"
+ },
+ "unsetImeiLock": {
+  "description": "Remove any existing IMEI lock configuration for the subscriber.",
+  "summary": "Unset IMEI lock configuration for Subscriber."
+ },
+ "updateSpeedClass": {
+  "description": "Changes the speed class of the specified subscriber.",
+  "summary": "Update Subscriber speed class."
+ }
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- On Android 12 and 13, Material 3 computes NeutralVariant96. The device colors have no
+         96, so the nearest, 95, is used -->
+    <color name="splash_background">@android:color/system_neutral2_50</color>
+    <!-- On Android 12 and 13, Material 3's primary is Primary40 -->
+    <color name="splash_mark">@android:color/system_accent1_600</color>
+</resources>

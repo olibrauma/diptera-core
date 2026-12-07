@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The splash logo. A logo without a background is placed in a 288dp square and must fit a 192dp
+    circle, so it has 1/6 padding on each side.
+-->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/splash_mark"
+    android:inset="16.667%" />

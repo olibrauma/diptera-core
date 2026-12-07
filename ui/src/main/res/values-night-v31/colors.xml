@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NeutralVariant10 at night -->
+    <color name="splash_background">@android:color/system_neutral2_900</color>
+    <!-- Primary80 at night -->
+    <color name="splash_mark">@android:color/system_accent1_200</color>
+</resources>

@@ -1,0 +1,13 @@
+*.iml
+.gradle
+local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Claude Code local settings (per-machine permissions; nothing to share)
+/.claude/

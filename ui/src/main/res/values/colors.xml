@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The splash screen background. The same color as the home screen background (pageBackground = surfaceContainerLow).
+         Without Material You, Material 3's default color scheme value (Neutral96) -->
+    <color name="splash_background">#F7F2FA</color>
+    <!-- The splash screen logo. The same color as the screen's primary. Without Material You,
+         this app's default color scheme value (Purple40) -->
+    <color name="splash_mark">#6650A4</color>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The splash screen logo. Its color follows Material You's primary (values*/colors.xml) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="190.5"
+    android:viewportHeight="190.5">
+    <path
+        android:pathData="@string/diptera_mark_path"
+        android:strokeColor="@color/splash_mark"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="bevel"
+        android:strokeWidth="8.9574" />
+</vector>

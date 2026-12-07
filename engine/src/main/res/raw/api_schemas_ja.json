@@ -1,0 +1,158 @@
+{
+ "putBundles": {
+  "shape": "choices",
+  "options": [
+   "D-500MB",
+   "DU-10GB",
+   "DU-50GB",
+   "DU-100GB",
+   "US-1MB",
+   "US-3MB",
+   "US-10MB",
+   "US-20MB",
+   "US-50MB",
+   "US-100MB",
+   "US-300MB",
+   "US-500MB",
+   "US-1GB",
+   "US-3GB",
+   "US-5GB",
+   "US-10GB"
+  ],
+  "description": "設定するバンドル。サブスクリプションがサポートするバンドルを指定してください。バンドル名のプレフィクス（末尾の `-xxMB` や `-xxGB` などサイズ表記を除いた部分）は、各サブスクリプションごとに以下のとおりです。\n\n- plan-D: `D`\n- plan-DU: `DU`\n- plan-US: `US`\n\n例: サブスクリプションが plan-D の場合は、`D-500MB` を設定できます。\n\n**Warning**: plan-K2 (K2-500MB)、plan-D (D-500MB)、planX3、planX3-EU のバンドルは変更できません。"
+ },
+ "subscriberDownlinkPingToUserEquipment": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "numberOfPingRequests",
+    "kind": "number",
+    "default": "1",
+    "maximum": 5,
+    "description": "ping の試行回数。"
+   },
+   {
+    "name": "timeoutSeconds",
+    "kind": "number",
+    "default": "1",
+    "maximum": 3,
+    "description": "各 ping 試行のタイムアウト秒数。"
+   }
+  ]
+ },
+ "registerSubscriber": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "groupId",
+    "kind": "text"
+   },
+   {
+    "name": "registrationSecret",
+    "kind": "text",
+    "required": true,
+    "description": "IoT SIM の PUK または PASSCODE"
+   },
+   {
+    "name": "tags",
+    "kind": "pairs",
+    "description": "任意のタグを設定できます。name プロパティに指定した値が、IoT SIM やグループなどのオブジェクトの名前として扱われます。"
+   }
+  ]
+ },
+ "sendSms": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "encodingType",
+    "kind": "number",
+    "default": "2",
+    "description": "メッセージ本体のエンコーディングタイプ。デフォルトは `2` (`DCS_UCS2`)。\n\n- `1`: 標準アルファベットをサポートする GSM 7 ビットで送信します。漢字やキリル文字、アラビア文字などは送信できません。最大 160 文字 (最大 140 バイト)。\n\n    例: `{\"encodingType\": 1, \"payload\": \"Test message.\"}`\n- `2`: 漢字やキリル文字、アラビア文字などをサポートする UCS-2 で送信します。最大 70 文字。\n\n    例: `{\"encodingType\": 2, \"payload\": \"テストメッセージ\"}`"
+   },
+   {
+    "name": "payload",
+    "kind": "text"
+   }
+  ]
+ },
+ "setExpiryTime": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "expiryAction",
+    "kind": "choice",
+    "options": [
+     "doNothing",
+     "deleteSession",
+     "deactivate",
+     "suspend",
+     "terminate",
+     "(null value)"
+    ],
+    "description": "期限切れ時のアクション。以下のいずれかを指定します。各設定について詳しくは、[IoT SIM の有効期限とアクションを設定する](/ja-jp/docs/air/set-expiry/) を参照してください。なお、`terminate` を指定する場合は、あらかじめ解約プロテクションを解除してください。\n\n省略した場合は、null 値が設定されます。\n- `doNothing` : 保留\n- `deleteSession` : セッション切断\n- `deactivate` : 休止\n- `suspend` : 利用中断\n- `terminate` : 解約\n- null 値 : (なし) (`doNothing` と同じ動作です)"
+   },
+   {
+    "name": "expiryTime",
+    "kind": "number",
+    "required": true,
+    "description": "有効期限として設定された日付のタイムスタンプ (UNIX 時間 (ミリ秒))"
+   }
+  ]
+ },
+ "setGroup": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "groupId",
+    "kind": "text",
+    "description": "グループ ID。[Group:listGroups API](#/Group/listGroups) で取得できます。"
+   }
+  ]
+ },
+ "setImeiLock": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "imei",
+    "kind": "text",
+    "description": "対象デバイスの IMEI。一時的に IMEI が報告されない場合でもセッションの確立を許可する場合は、`|ANONYMOUS` を追記します。\n\nたとえば、対象デバイスの IMEI が `123456789012345` の場合に `123456789012345|ANONYMOUS` を指定すると、一時的に IMEI が報告されない場合でもセッションの確立を許可します。"
+   }
+  ]
+ },
+ "putSubscriberTags": {
+  "shape": "rows",
+  "fields": [
+   {
+    "name": "tagName",
+    "kind": "text",
+    "required": true
+   },
+   {
+    "name": "tagValue",
+    "kind": "text",
+    "required": true
+   }
+  ]
+ },
+ "updateSpeedClass": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "speedClass",
+    "kind": "choice",
+    "options": [
+     "s1.minimum",
+     "s1.slow",
+     "s1.standard",
+     "s1.fast",
+     "s1.4xfast",
+     "s1.8xfast",
+     "u1.standard",
+     "u1.slow"
+    ],
+    "required": true,
+    "description": "速度クラス。以下のいずれかを指定します。ただし、サブスクリプションにあわせた速度クラスを指定してください。\n\n- plan01s、plan01s - Low Data Volume、planXM1、planX3 (X3-5MB)、planP1、plan-D (バンドルなし)、plan-D (D-500MB)、plan-K2 (K2-500MB)、plan-K の場合:\n    - `s1.minimum`\n    - `s1.slow`\n    - `s1.standard`\n    - `s1.fast`\n    - `s1.4xfast`\n- plan-US の場合:\n    - `s1.minimum`\n    - `s1.slow`\n    - `s1.standard`\n    - `s1.fast`\n    - `s1.4xfast`\n    - `s1.8xfast`\n- plan-DU の場合:\n    - `u1.standard`\n    - `u1.slow`\n\n**Warning**: plan-KM1 およびバーチャル SIM/Subscriber は、速度クラスが 1 種類のため変更できません。"
+   }
+  ]
+ }
+}

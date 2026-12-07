@@ -1,0 +1,39 @@
+{
+  "id": "this_device",
+  "order": 40,
+  "choosable": true,
+  "name": {"en": "This device", "ja": "この端末"},
+  "formats": ["json", "cbor", "msgpack"],
+  "protocols": ["udp", "tcp", "http"],
+  "hints": {
+    "location": {"en": "lat -90 to 90, lon -180 to 180 (degrees)", "ja": "lat -90〜90・lon -180〜180 (度)"},
+    "altitude": {"en": "alt (m) WGS84 ellipsoid height", "ja": "alt (m) WGS84 楕円体高"},
+    "speed": {"en": "speed (m/s)", "ja": "speed (m/s)"},
+    "bearing": {"en": "bearing 0 to 360 (degrees, 0 is north)", "ja": "bearing 0〜360 (度、0 が北)"},
+    "fix_time": {"en": "fix_time UNIX time (ms)", "ja": "fix_time UNIX 時間 (ミリ秒)"},
+    "accuracy": {"en": "accuracy (m) error radius at 68%", "ja": "accuracy (m) 68% の誤差半径"},
+    "battery": {"en": "bat 0 to 100 (%) (-1 while charging)", "ja": "bat 0〜100 (%) (-1 は充電中)"},
+    "signal": {"en": "rs 0 to 4 (-1 out of service)", "ja": "rs 0〜4 (-1 は圏外)"},
+    "temperature": {"en": "temp (°C)", "ja": "temp (℃)"},
+    "acceleration": {"en": "x, y, z (mG)", "ja": "x・y・z (mG)"},
+    "light": {"en": "lux (lx)", "ja": "lux (lx)"},
+    "time": {"en": "time UNIX time (ms)", "ja": "time UNIX 時間 (ミリ秒)"}
+  },
+  "fields": [
+    {"key": "time", "extra": "time", "value": "sent_at"},
+    {"key": "lat", "kind": "location", "value": "lat"},
+    {"key": "lon", "kind": "location", "value": "lon"},
+    {"key": "fix_time", "kind": "fix_time", "value": "fix_time"},
+    {"key": "accuracy", "kind": "accuracy", "value": "accuracy"},
+    {"key": "bat", "kind": "battery", "value": "battery_percent", "whenPresent": ["battery_percent"], "whenCharging": -1},
+    {"key": "alt", "kind": "altitude", "value": "alt"},
+    {"key": "speed", "kind": "speed", "value": "speed"},
+    {"key": "bearing", "kind": "bearing", "value": "bearing"},
+    {"key": "lux", "kind": "light", "value": "lux"},
+    {"key": "rs", "kind": "signal", "value": "rs"},
+    {"key": "temp", "kind": "temperature", "value": "temp"},
+    {"key": "x", "kind": "acceleration", "value": "x", "convert": "milli_g", "min": -8128, "max": 8128},
+    {"key": "y", "kind": "acceleration", "value": "y", "convert": "milli_g", "min": -8128, "max": 8128},
+    {"key": "z", "kind": "acceleration", "value": "z", "convert": "milli_g", "min": -8128, "max": 8128}
+  ]
+}

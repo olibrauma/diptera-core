@@ -1,0 +1,50 @@
+# Contributing
+
+English | [日本語](CONTRIBUTING.ja.md)
+
+## Issues are welcome
+
+- Bug reports
+- Feature requests
+- Reports of breakage caused by changes on the Soracom side
+
+When reporting a bug, include the device, the Android version, the app (Diptera
+or Diptera Core) and its version, and what you did and what happened. **Do not
+paste the private key of a virtual SIM, or values such as the SIM ID.** Anyone
+can read issues.
+
+## Code pull requests are not accepted for now
+
+This repository is Diptera Core. Diptera, on Google Play, is Diptera Core plus
+paid features, and its source is not public.
+
+Code contributed from outside can only be used under the GPL, so it cannot go
+into Diptera. To keep the two editions from drifting apart, the author writes
+all the code for now.
+
+Proposed fixes in an issue are welcome. The author will use them as a reference
+and rewrite them.
+
+This policy will be revisited if many people want to contribute code. In that
+case, contributors would be asked to sign a contributor license agreement (CLA)
+so the code can also be used in Diptera.
+
+## Wording in comments and docs
+
+Comments, test names and log messages in the code are written in English. Docs
+are written in English and Japanese. Use standard software development terms,
+not coined metaphors.
+
+Identifiers (classes, functions, variables, string resource names, ids) use
+standard English that names the role. When the name on screen changes, rename
+the ids, classes, files and string resources to match.
+
+## Where decisions live
+
+Decisions that branch the app's behavior are written once, in `engine.decision`,
+as pure functions of facts. `engine.state.AppState` combines the facts and is
+the only place that publishes the results, read-only. Screens and the engine
+read results from `AppState`; packages that own facts never read it. The Store
+edition follows the same rule with `store.model`, `store.decision` and
+`StoreEdition`. `ArchitectureTest` (Konsist) fails the build when a change breaks
+these rules.

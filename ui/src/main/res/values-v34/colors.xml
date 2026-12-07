@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- On Android 14 and later, the same device colors Material 3 uses -->
+    <color name="splash_background">@android:color/system_surface_container_low_light</color>
+    <color name="splash_mark">@android:color/system_primary_light</color>
+</resources>

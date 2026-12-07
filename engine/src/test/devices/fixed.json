@@ -1,0 +1,24 @@
+{
+  "id": "fixed",
+  "order": 10,
+  "name": {"en": "Fixed", "ja": "固定"},
+  "formats": ["json", "cbor", "msgpack"],
+  "protocols": ["udp", "http"],
+  "endpoints": {"http": "example.invalid:8080/in"},
+  "jsonParser": "@gpsmultiunit",
+  "hints": {
+    "location": {"en": "la, lo"},
+    "battery": {"en": "b 1 to 3 (-1 while charging)"},
+    "temperature": {"en": "t"},
+    "acceleration": {"en": "az (mG)"},
+    "report_type": {"en": "k"}
+  },
+  "fields": [
+    {"key": "la", "kind": "location", "value": "lat"},
+    {"key": "lo", "kind": "location", "value": "lon"},
+    {"key": "b", "kind": "battery", "value": "battery_step", "whenPresent": ["battery_step"], "whenCharging": -1},
+    {"key": "t", "kind": "temperature", "value": "temp"},
+    {"key": "az", "kind": "acceleration", "value": "z", "convert": "milli_g", "min": -8128, "max": 8128},
+    {"key": "k", "extra": "report_type", "value": "report_type"}
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The default night color scheme value (Neutral10) -->
+    <color name="splash_background">#1D1B20</color>
+    <!-- The default night color scheme value (Purple80) -->
+    <color name="splash_mark">#D0BCFF</color>
+</resources>

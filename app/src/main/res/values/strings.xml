@@ -1,0 +1,4 @@
+<resources>
+    <!-- Edition name. :ui does not define it; each app module defines its own. -->
+    <string name="app_name" translatable="false">Diptera Core</string>
+</resources>

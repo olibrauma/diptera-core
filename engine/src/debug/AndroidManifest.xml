@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Every entry point driven from adb accepts only callers with DUMP (the adb shell).
+         DUMP is a system permission that normal apps cannot hold. Without it, any app on a
+         device with a debug build could call these. -->
+    <application>
+        <!-- Debug builds only. Entry point to call metadata service reads from adb. -->
+        <receiver
+            android:name="com.olibrauma.dipteracore.engine.debug.MetadataProbeReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="com.olibrauma.dipteracore.DEBUG_METADATA_PROBE" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Debug builds only. Entry point to register a vSIM without a QR code. -->
+        <receiver
+            android:name="com.olibrauma.dipteracore.engine.debug.DebugProfileReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="com.olibrauma.dipteracore.DEBUG_ADD_PROFILE" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

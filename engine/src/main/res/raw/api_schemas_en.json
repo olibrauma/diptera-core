@@ -1,0 +1,158 @@
+{
+ "putBundles": {
+  "shape": "choices",
+  "options": [
+   "D-500MB",
+   "DU-10GB",
+   "DU-50GB",
+   "DU-100GB",
+   "US-1MB",
+   "US-3MB",
+   "US-10MB",
+   "US-20MB",
+   "US-50MB",
+   "US-100MB",
+   "US-300MB",
+   "US-500MB",
+   "US-1GB",
+   "US-3GB",
+   "US-5GB",
+   "US-10GB"
+  ],
+  "description": "Bundle to set. Specify a bundle supported by the subscription. The bundle name prefix (excluding size suffixes such as `-xxMB` or `-xxGB`) is as follows for each subscription:\n\n- plan-D: `D`\n- plan-DU: `DU`\n- plan-US: `US`\n\nExample: For subscription plan-US, you can set `US-300MB`.\n\n**Warning**: Bundles for plan-K2 (K2-500MB), plan-D (D-500MB), planX3, and planX3-EU cannot be changed."
+ },
+ "subscriberDownlinkPingToUserEquipment": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "numberOfPingRequests",
+    "kind": "number",
+    "default": "1",
+    "maximum": 5,
+    "description": "The number of attempt ping."
+   },
+   {
+    "name": "timeoutSeconds",
+    "kind": "number",
+    "default": "1",
+    "maximum": 3,
+    "description": "The timeout duration of each ping."
+   }
+  ]
+ },
+ "registerSubscriber": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "groupId",
+    "kind": "text"
+   },
+   {
+    "name": "registrationSecret",
+    "kind": "text",
+    "required": true,
+    "description": "PUK or PASSCODE for SIM."
+   },
+   {
+    "name": "tags",
+    "kind": "pairs",
+    "description": "An object which always contains at least one property \"name\" with a string value. If you give a subscriber/SIM a name, the name will be returned as the value of the \"name\" property. If the subscriber/SIM does not have a name, an empty string \"\" is returned. In addition, if you create any custom tags for the subscriber/SIM, each custom tag will appear as additional properties in the object."
+   }
+  ]
+ },
+ "sendSms": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "encodingType",
+    "kind": "number",
+    "default": "2",
+    "description": "Encoding type of the message body. Default is `2` (`DCS_UCS2`).\n\n- `1`: Send in GSM 7-bit that only supports standard alphabet. Kanji, Cyrillic, and Arabic characters cannot be sent. Maximum 160 characters (maximum 140 bytes).\n\n    Example: `{\"encodingType\": 1, \"payload\": \"Test message.\"}`\n- `2`: Send in UCS-2, which supports Kanji, Cyrillic, Arabic, etc. Maximum 70 characters.\n\n    Example: `{\"encodingType\": 2, \"payload\": \"テストメッセージ\"}`"
+   },
+   {
+    "name": "payload",
+    "kind": "text"
+   }
+  ]
+ },
+ "setExpiryTime": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "expiryAction",
+    "kind": "choice",
+    "options": [
+     "doNothing",
+     "deleteSession",
+     "deactivate",
+     "suspend",
+     "terminate",
+     "(null value)"
+    ],
+    "description": "Action at expiration. Specify one of the following Please refer to [Soracom Air Expiration Function](https://developers.soracom.io/en/docs/air/expiration/) for more detail. You have to disable termination protection if you want to specify `terminate` as an action.\n\nIf omitted, a null value is set.\n- `doNothing` : do nothing\n- `deleteSession` : delete session of the SIM if any\n- `deactivate` : change the SIM status to Inactive\n- `suspend` : change the SIM status to Suspended\n- `terminate` : forcibly end any existing connections, and terminate the SIM\n- null value : not set (It works the same as `doNothing`)"
+   },
+   {
+    "name": "expiryTime",
+    "kind": "number",
+    "required": true,
+    "description": "Timestamp of date and time set using the Expiration function (UNIX time in milliseconds)"
+   }
+  ]
+ },
+ "setGroup": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "groupId",
+    "kind": "text",
+    "description": "Group ID. The group ID can be obtained using the [Group:listGroups API](#!/Group/listGroups)."
+   }
+  ]
+ },
+ "setImeiLock": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "imei",
+    "kind": "text",
+    "description": "IMEI of the target device. If you want to establish a session even when the IMEI is temporarily not reported, append `|ANONYMOUS` to the IMEI value.\n\nFor example, if the IMEI specified is `123456789012345`, specifying `123456789012345|ANONYMOUS` as the parameter value will allow a session to be established even when the IMEI is temporarily not reported."
+   }
+  ]
+ },
+ "putSubscriberTags": {
+  "shape": "rows",
+  "fields": [
+   {
+    "name": "tagName",
+    "kind": "text",
+    "required": true
+   },
+   {
+    "name": "tagValue",
+    "kind": "text",
+    "required": true
+   }
+  ]
+ },
+ "updateSpeedClass": {
+  "shape": "fields",
+  "fields": [
+   {
+    "name": "speedClass",
+    "kind": "choice",
+    "options": [
+     "s1.minimum",
+     "s1.slow",
+     "s1.standard",
+     "s1.fast",
+     "s1.4xfast",
+     "s1.8xfast",
+     "u1.standard",
+     "u1.slow"
+    ],
+    "required": true,
+    "description": "Speed class. Specify one of the following. Please specify the speed class that matches the subscription.\n\n- For plan01s, plan01s - Low Data Volume, planXM1, planX3 (X3-5MB), planP1, plan-D (without bundle), plan-D (D-500MB), plan-K2 (K2-500MB), plan-K:\n    - `s1.minimum`\n    - `s1.slow`\n    - `s1.standard`\n    - `s1.fast`\n    - `s1.4xfast`\n- For plan-US:\n    - `s1.minimum`\n    - `s1.slow`\n    - `s1.standard`\n    - `s1.fast`\n    - `s1.4xfast`\n    - `s1.8xfast`\n- For plan-DU:\n    - `u1.standard`\n    - `u1.slow`\n\n**Warning**: Speed class for plan-KM1 and virtual SIM/Subscriber cannot be changed as there is only one speed class available."
+   }
+  ]
+ }
+}

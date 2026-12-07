@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      Soracom destinations are inside the Arc tunnel, so they use plain text. Cleartext is not allowed
+      for the whole app; only these destinations are exceptions.
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Sending over HTTP (Protocol.HTTP, the default). UDP and TCP are not covered by this config
+             (the cleartext restriction applies only to the HTTP stack). -->
+        <domain includeSubdomains="false">uni.soracom.io</domain>
+        <!-- Metadata service. Uses plain HTTP by default (MetadataClient.BASE_URL_HTTP).
+             It is reached only inside the tunnel, and a TLS handshake adds to the data usage. -->
+        <domain includeSubdomains="false">metadata.soracom.io</domain>
+        <!-- The same service by IP address. Used by the debug receiver driven from adb (MetadataProbeReceiver). -->
+        <domain includeSubdomains="false">100.127.100.127</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,443 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_scan_qr">スキャン</string>
+    <!-- vSIM が 1 つも無いときのホーム。何をするかはすぐ下のボタンが言うので、
+         ここでは「読み取ってください」と重ねず、読み取ると何になるかを言う。 -->
+    <string name="empty_home_title">QR コードから vSIM を登録</string>
+    <string name="empty_shown_when_added">vSIM の登録後に表示されます。</string>
+    <string name="action_start">開始</string>
+    <string name="record_time_left">送信まで %1$s</string>
+    <!-- 読み上げ用の状態。ボタンの動作 (開始/停止) とは別に、今どちらなのかを伝える -->
+    <string name="record_state_running">記録中</string>
+    <string name="record_state_idle">停止中</string>
+    <string name="action_stop">停止</string>
+    <string name="action_vsim_drawer">vSIM を切り替え</string>
+    <!-- vSIM のドロワー。登録済みを並べて切り替える、Android の [SIM] 画面にあたる場所。 -->
+    <!-- <annotation link="config"> で囲んだ語は、接続構成の画面へのリンクになる。 -->
+    <string name="drawer_vsim_not_kept_title">vSIM は端末に保存されません</string>
+    <string name="drawer_vsim_not_kept_body">アプリを終了する前に<annotation link="config">接続構成</annotation>を書き出してください。</string>
+    <!-- 一覧が空のときの行。どの一覧も「{何}はありません。」の形で言う (tags_empty、allowed_ips_empty と揃える)。 -->
+    <string name="drawer_vsim_empty">vSIM はありません。</string>
+    <string name="drawer_vsim_add_more">その他の追加方法</string>
+    <string name="drawer_vsim_create">鍵ペアから作成</string>
+    <string name="drawer_vsim_add">vSIM を追加</string>
+    <!-- 上限で「追加」を押したときのスナックバー。枚数は言わない (上限はエディションで違う)。 -->
+    <string name="vsim_full">登録できる vSIM の上限に達しています</string>
+    <!-- %1$s は SIM の名前。取れていなければ公開鍵。 -->
+    <string name="drawer_vsim_remove_confirm">解除</string>
+    <!-- 読み上げ用。行が並ぶので、どれを解除するボタンなのかを言う。 -->
+    <string name="drawer_vsim_remove_action">%1$s の登録を解除</string>
+    <!-- メタデータサービスの一覧。操作 1 件を実際に叩くところ。 -->
+    <string name="op_run">実行</string>
+    <!-- 欄のラベルは API のスキーマから来る。必須のものに * を付けるだけ。 -->
+    <string name="op_choice_unset">指定しない</string>
+    <string name="field_missing">入力してください</string>
+    <string name="choice_missing">選択してください</string>
+    <string name="op_row_add">行を追加</string>
+    <string name="op_row_remove">行を削除</string>
+    <string name="op_no_endpoint">メタデータサービスに対応するエンドポイントがないため、端末からは実行できません。</string>
+    <string name="op_blocked_no_vsim">vSIM がありません</string>
+    <string name="op_blocked_offline">接続していません</string>
+    <string name="client_key_regenerate_title">鍵を再作成する</string>
+    <string name="session_reset_title">セッションを切断</string>
+    <string name="severity_confirm">確認</string>
+    <string name="severity_caution">注意</string>
+    <string name="severity_warning">警告</string>
+    <string name="severity_danger">危険</string>
+    <string name="risk_group_may_lose">所属先でメタデータサービスが無効だと、この端末で操作できなくなります。</string>
+    <string name="risk_group_lose">この端末で操作できなくなります。元に戻すにはコンソールでの操作が必要です。</string>
+    <string name="risk_never_again">この SIM は二度と使えなくなります。</string>
+    <string name="risk_comm_stops">通信が止まり、この端末で操作できなくなります。元に戻すにはコンソールでの操作が必要です。</string>
+    <string name="risk_comm_may_stop">通信が止まり、この端末で操作できなくなることがあります。</string>
+    <string name="risk_key_regenerate">新しい公開鍵をコンソールで登録するまで、接続できません。</string>
+    <string name="risk_vsim_remove">%1$s を再び使うには、QR コードの読み取りが必要です。</string>
+    <string name="risk_session_reset">通信が一時的に切断されます。まれに再接続できなくなることがあります。</string>
+    <string name="risk_allowed_ips_delete">「%1$s」への通信はトンネルを経由しなくなります。</string>
+    <!-- 接続構成から出す QR。中身は保存してある wg-quick の設定そのもの。 -->
+    <string name="config_qr_title">QR コード</string>
+    <string name="config_qr_row">接続構成を QR コードで書き出し</string>
+    <string name="config_qr_warning_title">秘密鍵が含まれます</string>
+    <string name="config_qr_warning_body">第三者に見られないよう注意してください。</string>
+    <string name="config_qr_show">表示</string>
+    <string name="config_qr_hide">非表示</string>
+    <string name="config_qr_boost">高コントラスト表示 (画面輝度を最大化)</string>
+    <!-- 真似る機種。名前は製品名そのまま。 -->
+    <string name="device_row">デバイス</string>
+    <!-- 選べないデバイスを選ぼうとして、ロック解除の案内も無いときのスナックバー。 -->
+    <string name="device_unavailable">このデバイスは選べません</string>
+    <string name="this_device">この端末</string>
+    <string name="this_device_summary">この端末のセンサーを選んで送信</string>
+    <string name="payload_needs_location">位置を有効にすると選択できます</string>
+    <string name="payload_locked_by_model">%1$sでは変更できません</string>
+    <!-- 送る間隔。0 の単位は出さないので、3 つを組み合わせて 1 行にする。 -->
+    <string name="interval_row">間隔</string>
+    <string name="exact_interval_row">厳密な送信間隔</string>
+    <string name="exact_interval_on">スリープ中も間隔どおりに送信</string>
+    <string name="exact_interval_off">スリープ中は送信が遅れることがあります</string>
+    <string name="interval_hours">%1$d 時間</string>
+    <string name="interval_minutes">%1$d 分</string>
+    <string name="interval_seconds">%1$d 秒</string>
+    <string name="interval_empty">秒数を入力してください。</string>
+    <string name="interval_not_a_number">整数で入力してください。</string>
+    <string name="interval_too_short">10 秒以上にしてください。</string>
+    <string name="interval_too_long">86400 秒 (24 時間) 以内にしてください。</string>
+    <string name="interval_field_label">秒</string>
+    <!-- 送る形。バイナリはサーバー側のパーサーに JSON へ戻してもらう。 -->
+    <string name="section_sending">送信</string>
+    <string name="payload_format_row">形式</string>
+    <!-- 送る経路。 -->
+    <string name="protocol_row">プロトコル</string>
+    <string name="payload_format_binary">バイナリ</string>
+    <!-- 測った値ではないのに本文に入るもの。機種が決めていて、外せない。 -->
+    <string name="payload_row">センサー</string>
+    <string name="payload_row_note">送信データ定義</string>
+    <string name="section_measurement">測定</string>
+    <!-- ドロワーの上部に出す SIM の値。どちらも一度読めたら変わらない。 -->
+    <!-- 同じセクションに並ぶものは、同じときに現れて同じときに消える。 -->
+    <string name="section_payload_location">測位</string>
+    <string name="section_payload_sensors">環境</string>
+    <string name="section_payload_record">デバイス</string>
+    <string name="payload_extra_time">時刻</string>
+    <string name="payload_extra_kind">送信種別</string>
+    <!-- 行に添える参考。キー名と取りうる値で、出どころは各機種の公開仕様。 -->
+    <!-- グループのバイナリパーサーと、送ろうとしているものが噛み合わないとき。
+         噛み合っているときは何も言わない (正しさは既定なので、言うと雑音になる)。
+         見出しだけで足り、貼り付ける文字列があるときはそれを添える。 -->
+    <string name="parser_title">バイナリパーサーを設定してください</string>
+    <!-- メタデータサービスが無効だと、グループの設定をそもそも読めない。
+         黙っていると、警告が無いことが「噛み合っている」に見えてしまう。 -->
+    <string name="metadata_disabled_title">メタデータサービスを有効にしてください</string>
+    <string name="metadata_disabled_body">バイナリパーサーの設定を確認できません。</string>
+    <string name="payload_format_copy">フォーマットをコピー</string>
+    <string name="payload_format_copied">コピーしました</string>
+    <string name="action_save">保存</string>
+    <string name="device_sample_help">送信データ形式</string>
+    <!-- どの画面からでも使う一般の操作 -->
+    <string name="action_close">閉じる</string>
+    <string name="action_cancel">キャンセル</string>
+    <!-- 読み上げ用。バッジが付いているときは、バッジの数も伝える -->
+    <string name="action_settings_attention">設定 (確認が必要な項目が %1$d 件)</string>
+    <string name="action_toggle_vsim_title">名前と公開鍵を切り替え</string>
+    <!-- 畳んだ 1 行の一言。5 つのうち 1 つでも欠けていれば「足りていません」。 -->
+    <string name="status_summary_ok">設定完了</string>
+    <string name="status_summary_trouble">設定未完了</string>
+    <string name="status_summary_unknown">設定を確認中</string>
+    <!-- 足りているものの数 / 全部の数 -->
+    <!-- バーの名前。何の話かだけを言う。5 つが横に並ぶので、全角 4 文字までに
+         収める (実測。これ以上は「読み取…」と切れる)。 -->
+    <string name="status_name_connection">接続</string>
+    <string name="status_name_metadata">読み取り</string>
+    <string name="status_name_write">書き込み</string>
+    <string name="status_name_harvest">保存</string>
+    <string name="status_expand">詳細を表示</string>
+    <string name="status_collapse">詳細を隠す</string>
+    <string name="status_msg_connection_ok_body">vSIM で接続しています。</string>
+    <string name="connection_failed">接続できませんでした</string>
+    <string name="connection_swipe_to_reconnect">下にスワイプすると再接続します。</string>
+    <string name="connection_allow_vpn_hint">VPN の使用を許可すると接続します。</string>
+    <string name="action_allow_vpn">VPN を許可</string>
+    <string name="vpn_consent_title">VPN で接続します</string>
+    <string name="vpn_consent_body">Diptera は Android の VPN を使って接続します。VPN を経由するのはこのアプリの通信のみで、他のアプリの通信には影響しません。続いて Android の許可画面が表示されます。</string>
+    <string name="action_continue">続ける</string>
+    <string name="message_vpn_denied">接続には VPN の許可が必要です</string>
+    <string name="status_msg_connection_off_body">接続構成を確認してください。</string>
+    <!-- 設定の各画面。切れているので問い合わせを投げなかったとき。失敗ではない。 -->
+    <!-- 設定の画面の中身が読めなかったときの空状態。直す先はトップの状態の一覧。 -->
+    <string name="settings_check_incomplete">未完了の設定を確認してください。</string>
+    <string name="settings_check_network">通信状態を確認してください。</string>
+    <string name="status_msg_connection_no_vsim_body">vSIM がまだ登録されていません。</string>
+    <string name="status_msg_connection_wait_body">ハンドシェイク待機中です。成立するまでサーバー側の値は取得できません。</string>
+    <string name="status_msg_group_ok_body">グループに所属しています。</string>
+    <string name="status_msg_group_off_body">SIM をグループに所属させてください。</string>
+    <string name="status_msg_metadata_ok_body">メタデータサービスが有効です。</string>
+    <string name="status_msg_metadata_disabled_body">メタデータサービスを有効にしてください。</string>
+    <string name="status_msg_harvest_ok_body">データの保存が有効です。</string>
+    <string name="status_msg_harvest_off_body">グループ設定でデータの保存を有効にしてください。</string>
+    <string name="status_msg_write_ok_body">書き込みが有効です。</string>
+    <string name="status_msg_write_off_body">メタデータの読み取り専用を無効にしてください。</string>
+    <!-- 上が止まっているせいで使えない行。直す先はここではない。 -->
+    <string name="status_msg_unusable_body">利用できません</string>
+    <!-- 本当に分からないとき。データの保存だけが到達する。 -->
+    <string name="status_msg_unknown_body">確認できません</string>
+    <!-- 読み取り専用のときに、書く形を開く代わりに出す知らせ。 -->
+    <string name="write_read_only">メタデータサービスが読み取り専用です</string>
+    <!-- AllowedIPs の画面。ラベルは短くし、中身は (i) の吹き出しが引き受ける。 -->
+    <string name="allowed_ips_auto_label">自動</string>
+    <string name="allowed_ips_auto_help">自動とは</string>
+    <string name="allowed_ips_auto_help_body">メタデータが有効のときは取得した値を、それ以外のときは %1$s を設定します。</string>
+    <string name="warn_protection_blocked_by_terminate">期限切れ時のアクションが「解約」の間は有効にできません</string>
+
+    <!--
+      この values/ が書かれている言語。日付の書式に使う (曜日の綴りなど)。
+      端末のロケールではなくこちらを使う: 画面に出る言葉はここの訳語なので、
+      曜日だけ端末の言語になると混ざる。翻訳を足すときは、その言語のタグにすること。
+    -->
+    <string name="locale_tag">ja</string>
+
+    <!-- 送信済みデータ -->
+    <string name="harvest_empty">送信履歴はありません</string>
+    <string name="harvest_end">これ以上ありません</string>
+    <!-- 日付の見出し。表示中の年と同じ年なら record_date_format_same_year のほう。 -->
+    <string name="date_format">y 年 M 月 d 日 (E)</string>
+    <string name="record_date_format_same_year">M 月 d 日 (E)</string>
+    <string name="copied_format">%1$s をコピーしました</string>
+    <string name="record_copy_time">時刻</string>
+    <string name="record_expand">展開</string>
+    <string name="record_collapse">折りたたむ</string>
+    <string name="record_show_fields">フィールド表示</string>
+    <string name="record_show_json">JSON 表示</string>
+    <string name="harvest_desc_category">カテゴリ</string>
+    <!-- アイコンだけの行の読み上げ。届いたキーの名前をそのまま読ませる。 -->
+    <!-- 綴りは応答のキーそのもの。lint の綴り検査は dns1 を打ち間違いと見る。 -->
+    <!-- Connection 2 の行の名前。こちらは目に見えるので日本語で書く。 -->
+    <string name="connection_field_session_id">セッション ID</string>
+    <string name="connection_field_created">作成日時</string>
+    <string name="connection_field_gateway_public">ゲートウェイ (グローバル)</string>
+    <string name="connection_field_gateway_private">ゲートウェイ (プライベート)</string>
+    <string name="session_online">オンライン</string>
+    <string name="session_offline">オフライン</string>
+    <!-- うまくいかなかったこと。:engine が返した種類ごとの一言。 -->
+    <string name="problem_unreachable">応答がありませんでした</string>
+    <string name="problem_unreadable">レスポンスの解析に失敗しました</string>
+    <string name="problem_config_not_editable">設定の更新に失敗しました</string>
+    <string name="problem_reconnected_not_saved">再接続しましたが、設定の保存に失敗しました</string>
+    <string name="problem_keys_not_saved">鍵を生成しましたが、保存に失敗しました</string>
+    <string name="problem_key_pair_failed">鍵ペアの生成に失敗しました</string>
+    <string name="problem_unexpected">処理を完了できませんでした</string>
+    <string name="problem_not_a_vsim_qr">vSIM の QR コードを撮影してください</string>
+    <string name="problem_scanner_failed">QR コードを読み取れませんでした</string>
+    <!-- 初めて使うとき、読み取りの部品を取りに行っている間。少し待てば使える。 -->
+    <string name="problem_scanner_preparing">QR コードスキャナーを準備中です</string>
+    <string name="problem_scanner_play_services_outdated">Google Play 開発者サービスを更新してください</string>
+    <string name="problem_vsim_not_saved">保存できませんでした (この起動中のみ有効)</string>
+    <!-- 保存先が登録を拒否した (上限、上限を確かめられないなど)。この起動中も登録していない。 -->
+    <string name="problem_vsim_rejected">vSIM を登録できませんでした</string>
+    <string name="problem_stored_config_unreadable">保存された設定を読み取れませんでした</string>
+    <string name="problem_tunnel_connect_failed">トンネルの接続に失敗しました</string>
+    <string name="problem_tunnel_unstable">トンネルが不安定です</string>
+    <string name="problem_tunnel_disconnect_failed">トンネルの切断に失敗しました</string>
+    <string name="message_nothing_to_send">送信対象の項目がありません</string>
+    <!-- 位置を送る設定で送信を始めたが、位置情報の許可が下りなかった。送信は始める。 -->
+    <string name="message_location_denied">位置情報なしで送信します</string>
+    <!-- 送る項目が位置だけで、位置情報の許可が下りなかった。送信は始めない。 -->
+    <string name="message_nothing_without_location">送信には位置情報の許可が必要です</string>
+    <!-- バックグラウンドで送る仕組みを始められなかった。送信は続くが、アプリを離れると一時停止する。 -->
+    <string name="message_background_unavailable">バックグラウンドで送信できません</string>
+    <!-- スナックバーの操作。このアプリの設定画面 (権限など) を開く。 -->
+    <string name="action_open_settings">設定</string>
+    <!-- 送るセンサーの区分の名前。 -->
+    <string name="sensor_location">位置</string>
+    <string name="sensor_altitude">高度</string>
+    <string name="sensor_speed">速度</string>
+    <string name="sensor_bearing">方位</string>
+    <string name="sensor_fix_time">測位時刻</string>
+    <string name="sensor_accuracy">測位誤差</string>
+    <string name="sensor_battery">バッテリー</string>
+    <string name="sensor_signal">電波強度</string>
+    <string name="sensor_temperature">温度</string>
+    <string name="sensor_temperature_help_body">バッテリー温度です。外気温ではありません。</string>
+    <string name="info_about_format">%1$s とは</string>
+    <string name="sensor_acceleration">加速度</string>
+    <string name="sensor_light">照度</string>
+    <!-- グループの設定で、ネームスペースに属さない値を集めたセクションの見出し。 -->
+    <string name="group_section_other">その他</string>
+    <!-- 設定とメタデータサービスの一覧に出す、操作のまとまりの見出しと一言。 -->
+    <string name="catalog_subscriber_title">サブスクライバー</string>
+    <string name="catalog_subscriber_subtitle">回線・名前・タグ・グループ</string>
+    <string name="catalog_session_title">セッション</string>
+    <string name="catalog_session_subtitle">セッション履歴・切断</string>
+    <string name="catalog_data_title">データ</string>
+    <string name="catalog_data_subtitle">送信データ・ユーザーデータ</string>
+    <string name="catalog_terminate_title">解約</string>
+    <string name="catalog_terminate_subtitle">解約・有効期限</string>
+    <string name="catalog_other_title">その他</string>
+    <string name="catalog_other_subtitle">vSIM では使用しない操作</string>
+    <string name="catalog_wireguard_title">接続構成</string>
+    <string name="catalog_wireguard_subtitle">サーバーの鍵・AllowedIPs</string>
+    <string name="catalog_current_session_title">セッション</string>
+    <string name="catalog_current_session_subtitle">現在のセッション・履歴</string>
+    <!-- common -->
+    <string name="action_back">戻る</string>
+    <!-- about -->
+    <string name="about_section_line">回線</string>
+    <string name="term_operator_id">オペレーター ID</string>
+    <!-- common -->
+    <string name="term_details">詳細</string>
+    <!-- about -->
+    <string name="about_details_summary">速度クラス・プラン・ステータス</string>
+    <string name="about_section_manage">管理</string>
+    <string name="term_name">名前</string>
+    <string name="about_name_unset">(未設定)</string>
+    <string name="term_tags">タグ</string>
+    <plurals name="count_items">
+        <item quantity="other">%1$d 件</item>
+    </plurals>
+    <!-- common -->
+    <string name="term_group">グループ</string>
+    <string name="group_none">(未所属)</string>
+    <!-- about -->
+    <string name="about_termination_summary">有効期限・解約プロテクション</string>
+    <string name="about_rename_title">名前を変更</string>
+    <!-- common -->
+    <!-- about -->
+    <string name="leave_group_confirm">離脱する</string>
+    <!-- common -->
+    <!-- about -->
+    <!-- common -->
+    <string name="state_loading">読み込み中…</string>
+    <!-- about -->
+    <string name="allowed_ips_empty">AllowedIPs はありません。</string>
+    <string name="allowed_ips_auto_locked">自動のとき編集できません</string>
+    <string name="tags_empty">タグはありません。</string>
+    <string name="tags_add">タグを追加</string>
+    <string name="tags_edit_title">タグを編集</string>
+    <!-- common -->
+    <string name="action_delete">削除</string>
+    <!-- about -->
+    <string name="tags_key">キー</string>
+    <string name="tags_key_reserved">「%1$s」は名前として使われているため、タグには使えません。</string>
+    <string name="tags_value">値</string>
+    <string name="action_edit_format">%1$s を編集</string>
+    <string name="action_delete_format">%1$s を削除</string>
+    <string name="about_load_failed">SIM 情報を取得できませんでした</string>
+    <string name="action_decide">決定</string>
+    <string name="action_retry">再試行</string>
+    <!-- terminate -->
+    <string name="terminate_expiry">有効期限</string>
+    <string name="terminate_date">日付</string>
+    <string name="terminate_time">時刻</string>
+    <string name="terminate_expiry_action">期限切れ時のアクション</string>
+    <string name="expiry_action_do_nothing">保留 (何もしない)</string>
+    <string name="expiry_action_delete_session">セッション切断</string>
+    <string name="expiry_action_deactivate">休止</string>
+    <string name="expiry_action_suspend">利用中断</string>
+    <string name="terminate_unset">未設定</string>
+    <string name="action_next">次へ</string>
+    <string name="terminate_needs_unprotect">解約プロテクションを無効にすると選択できます</string>
+    <string name="terminate_scheduled_at">%1$s %2$s にこの SIM が解約されます。取り消せません。</string>
+    <string name="terminate_scheduled_on_expiry">期限が来るとこの SIM が解約されます。取り消せません。</string>
+    <!-- common -->
+    <string name="title_settings">設定</string>
+    <!-- terminate -->
+    <string name="terminate_sim_title">この SIM を解約</string>
+    <string name="terminate_confirm">解約する</string>
+    <string name="term_termination_protection">解約プロテクション</string>
+    <!-- wireguard -->
+    <string name="wireguard_section_server">サーバー</string>
+    <string name="term_endpoint">エンドポイント</string>
+    <!-- common -->
+    <string name="term_public_key">公開鍵</string>
+    <!-- wireguard -->
+    <string name="wireguard_section_client">クライアント</string>
+    <!-- common -->
+    <string name="term_ip_address">IP アドレス</string>
+    <!-- wireguard -->
+    <string name="wireguard_section_export">書き出し</string>
+    <string name="wireguard_endpoint_title">サーバーのエンドポイント</string>
+    <string name="wireguard_endpoint_label">ホスト:ポート</string>
+    <string name="wireguard_server_key_title">サーバーの公開鍵</string>
+    <string name="wireguard_server_key_label">base64 の公開鍵</string>
+    <string name="wireguard_address_title">この端末の IP アドレス</string>
+    <string name="wireguard_address_label">アドレス/プレフィックス長</string>
+    <string name="wireguard_allowed_ips_mismatch">AllowedIPs がサーバーの値と一致しません</string>
+    <string name="wireguard_allowed_ips_mismatch_detail">ここにない宛先への通信はトンネルを経由しません。AllowedIPs の [自動] を有効にすると、サーバーの値と一致します。</string>
+    <!-- session -->
+    <string name="session_section_current">現在の状態</string>
+    <string name="session_state">状態</string>
+    <string name="session_section_summary">概要</string>
+    <string name="term_region">リージョン</string>
+    <string name="session_section_history">履歴</string>
+    <!-- common -->
+    <string name="session_recent">最近のセッション</string>
+    <string name="session_recent_note">古いセッションは表示されない場合があります。</string>
+    <!-- session -->
+    <!-- common -->
+    <string name="empty_none">ありません</string>
+    <!-- session -->
+    <string name="session_reset_confirm">切断する</string>
+    <!-- group -->
+    <string name="group_section_membership">所属</string>
+    <string name="term_group_id">グループ ID</string>
+    <string name="group_leave">グループから離脱</string>
+    <string name="group_configuration">グループの設定</string>
+    <string name="group_configuration_unreadable">取得できません</string>
+    <string name="group_change_title">グループを変更</string>
+    <string name="group_change_confirm">変更する</string>
+    <!-- common -->
+    <string name="title_telemetry">テレメトリ</string>
+    <string name="title_security_legal">セキュリティと法的情報</string>
+    <string name="section_security">セキュリティ</string>
+    <string name="section_legal">法的情報</string>
+    <string name="term_metadata_service">メタデータサービス</string>
+    <!-- sending -->
+    <string name="legal_licenses">ライセンス</string>
+    <string name="legal_licenses_summary">同梱のサードパーティ製ソフトウェア</string>
+    <string name="licenses_section_libraries">ライブラリ</string>
+    <string name="licenses_api_docs_attribution"><annotation link="metadata">メタデータサービス</annotation>の画面に表示する操作の説明は、SORACOM の OpenAPI 定義 (soracom-cli の generators/assets/soracom-api.{ja,en}.yaml) から summary と description を抜粋したものです。「SORACOM」は株式会社ソラコムの商標で、本アプリは同社の公式アプリではありません。</string>
+    <string name="licenses_icons_attribution">画面のアイコンは Material Symbols を Android のベクタードローアブルに変換したものです (Copyright Google LLC)。元の SVG の URL は、各ファイルの先頭のコメントにあります。</string>
+    <!-- client_key -->
+    <string name="client_key_regenerate_confirm">再作成</string>
+    <string name="client_key_register_title">新しい公開鍵</string>
+    <string name="client_key_register_message">コンソールから公開鍵を登録してください。</string>
+    <!-- allowed_ips -->
+    <string name="allowed_ips_edit_title">宛先を編集</string>
+    <string name="allowed_ips_edit_hint">この宛先のみを変更し、トンネルを再接続します。</string>
+    <string name="allowed_ips_add_title">宛先を追加</string>
+    <string name="allowed_ips_add_hint">例: 100.127.0.0/16。追加後、トンネルを再接続します。</string>
+    <string name="action_add">追加</string>
+    <!-- detail -->
+    <string name="detail_section_network">ネットワーク</string>
+    <string name="term_status">ステータス</string>
+    <string name="term_plan">プラン</string>
+    <string name="term_speed_class">速度クラス</string>
+    <string name="term_module_type">モジュールタイプ</string>
+    <string name="term_serial_number">製造番号</string>
+    <string name="detail_section_device">デバイス</string>
+    <!-- settings -->
+    <string name="settings_section_app">アプリ</string>
+    <string name="settings_telemetry_summary">デバイス・測定・送信</string>
+    <string name="settings_security_legal_summary">権限・ライセンス</string>
+    <!-- home -->
+    <string name="home_connecting">接続しています</string>
+    <string name="connection_disconnected">未接続</string>
+    <string name="connection_connecting">接続中…</string>
+    <string name="connection_connected">接続済み</string>
+    <string name="connection_no_handshake">応答なし (ハンドシェイク未成立)</string>
+    <string name="connection_incomplete">接続構成が未完了</string>
+    <string name="connection_revoked">アプリの外で切断されました</string>
+    <string name="connection_not_permitted">VPN が許可されていません</string>
+    <string name="connection_error">エラー</string>
+    <!-- user_data -->
+    <string name="user_data_json_hint">JSON 形式で保存</string>
+    <string name="user_data_array_as_json">配列は行単位で表示できないため、JSON 形式で表示しています</string>
+    <!-- metadata -->
+    <string name="metadata_response">レスポンス</string>
+    <string name="metadata_empty_response">(空のレスポンス)</string>
+    <!-- session_runs -->
+    <!-- vsim_label -->
+    <string name="vsim_locked">ロック中</string>
+    <string name="vsim_name_unknown">名前未取得</string>
+    <!-- サーバーのエラーを言い換えたもの。 -->
+    <string name="soracom_error_group_not_found">グループ ID が見つかりません。コンソールで確認してください。</string>
+    <string name="soracom_error_internal">サーバー側でエラーが発生しました。入力内容を確認して、しばらくしてからもう一度お試しください。</string>
+    <string name="soracom_error_not_for_virtual">バーチャル SIM ではこの操作に対応していません。</string>
+    <string name="soracom_error_protected">解約プロテクションが有効です。コンソールで解除してください。</string>
+    <string name="soracom_error_read_only">このグループのメタデータサービスが読み取り専用です。コンソールのグループ設定で「読み取り専用」を OFF にしてください。</string>
+    <string name="soracom_error_metadata_disabled">このグループのメタデータサービスが無効です。コンソールのグループ設定で有効にしてください。</string>
+    <string name="soracom_error_no_group">SIM がグループに所属していません。コンソールで SIM をグループに所属させてください。</string>
+    <!-- 有効期限の日付と時刻。ロケールは locale_tag。 -->
+    <!-- %1$s は日付、%2$s はタイムゾーンの ID (Asia/Tokyo など)。 -->
+    <!-- 長押しで値をコピーする、という操作の名前。読み上げで使う。 -->
+    <string name="action_copy">コピー</string>
+    <!-- 訳さない語。仕様やコンソールの画面での綴りのまま出す。 -->
+    <!-- 値が無い項目の表示。これはコピーしない。 -->
+    <!-- ライセンスの一覧のうち、コピーして持ち込んだもの。帰属表示なので原文の名前のまま。 -->
+    <!-- 日付と時刻の繋ぎ方。%1$s は record_date_format、%2$s は record_time_format。 -->
+    <!-- 設定の進み具合を 1 つのタップ領域として読み上げるときの文。%1$s は状態、%2$s は「5/5」のような数。 -->
+    <string name="license_soracom_api">SORACOM API</string>
+    <!-- バックグラウンド送信が使う許可 (BackgroundAccess)。名前は Android の設定に合わせる。 -->
+    <string name="settings_permissions_title">権限</string>
+    <string name="settings_permissions_summary">Android の設定で確認・変更</string>
+    <string name="settings_vpn_title">VPN</string>
+    <string name="settings_vpn_permitted">許可済み</string>
+    <string name="settings_vpn_not_permitted">未許可</string>
+</resources>

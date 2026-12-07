@@ -1,0 +1,106 @@
+{
+ "activateSubscriber": {
+  "description": "指定した Subscriber のステータスを「使用中 (active)」に変更する。",
+  "summary": "Subscriber のステータスを「使用中 (active)」に変更する"
+ },
+ "deactivateSubscriber": {
+  "description": "指定した Subscriber のステータスを「休止中 (inactive)」に変更する。",
+  "summary": "Subscriber のステータスを「休止中 (inactive)」に変更する"
+ },
+ "deleteSubscriberSession": {
+  "description": "指定した Subscriber のセッションを切断する。",
+  "summary": "Subscriber のセッションを切断する"
+ },
+ "deleteSubscriberTag": {
+  "description": "指定した Subscriber のタグを削除する。",
+  "summary": "Subscriber のタグを削除する"
+ },
+ "disableTermination": {
+  "description": "指定した Subscriber の解約プロテクションを設定する (解約できないようにする)。",
+  "summary": "Subscriber の解約プロテクションを設定する (解約できないようにする)"
+ },
+ "enableTermination": {
+  "description": "指定した Subscriber の解約プロテクションを解除する (解約できるようにする)。",
+  "summary": "Subscriber の解約プロテクションを解除する (解約できるようにする)"
+ },
+ "getDataFromSubscriber": {
+  "description": "指定した IoT SIM から Harvest Data に送信されたデータの中で、条件に合うデータを取得します。データエントリが 1 ページに収まらない場合は、同じ条件で次のページを取得するための URL が、レスポンスの `link` ヘッダーに含まれます。",
+  "summary": "IoT SIM から Harvest Data に送信したデータを取得する"
+ },
+ "getGroup": {
+  "description": "Group ID で指定された Group を返す。",
+  "summary": "グループの情報を取得する"
+ },
+ "getSubscriber": {
+  "description": "指定した Subscriber の情報を取得する。",
+  "summary": "Subscriber の情報を取得する"
+ },
+ "listSessionEvents": {
+  "description": "指定した Subscriber に関する過去 32 日間のセッションの作成 / 変更 / 切断のイベント履歴を取得します。イベント履歴が 1 ページに収まらない場合は、同じ条件で次のページを取得するための URL が、レスポンスの `link` ヘッダーに含まれます。",
+  "summary": "セッション履歴リストを取得する"
+ },
+ "putBundles": {
+  "description": "指定した Subscriber にバンドルを設定します。",
+  "summary": "Subscriber にバンドルを設定する"
+ },
+ "putSubscriberTags": {
+  "description": "指定した Subscriber のタグを追加 / 更新する。",
+  "summary": "Subscriber のタグを追加 / 更新する"
+ },
+ "registerSubscriber": {
+  "description": "オペレーターに Subscriber を登録する。",
+  "summary": "Subscriber を登録する"
+ },
+ "reportLocalInfo": {
+  "description": "Subscriber に対し、SIM ローカル情報レポートを更新するように指示する。",
+  "summary": "SIM ローカル情報レポートを更新する"
+ },
+ "sendSms": {
+  "description": "指定した Subscriber 宛に SMS を送信する。",
+  "summary": "Subscriber を IMSI で指定して SMS を送信する"
+ },
+ "setExpiryTime": {
+  "description": "指定した Subscriber の有効期限とアクションを設定する。",
+  "summary": "Subscriber の有効期限とアクションを設定する"
+ },
+ "setGroup": {
+  "description": "IoT SIM を SIM グループに所属させます。",
+  "summary": "IoT SIM を SIM グループに所属させる"
+ },
+ "setImeiLock": {
+  "description": "指定した Subscriber の IMEI ロックを設定する。",
+  "summary": "Subscriber の IMEI ロックを設定する"
+ },
+ "setSubscriberToStandby": {
+  "description": "指定した Subscriber のステータスを「利用開始待ち (standby)」に変更する。",
+  "summary": "Subscriber のステータスを「利用開始待ち (standby)」に変更する"
+ },
+ "subscriberDownlinkPingToUserEquipment": {
+  "description": "指定した Subscriber に ICMP ping リクエストを送信する。",
+  "summary": "Subscriber に対して ping リクエストを送信する"
+ },
+ "suspendSubscriber": {
+  "description": "指定した Subscriber のステータスを「利用中断中 (suspended)」に変更する。",
+  "summary": "Subscriber のステータスを「利用中断中 (suspended)」に変更する"
+ },
+ "terminateSubscriber": {
+  "description": "指定した Subscriber を解約する。",
+  "summary": "Subscriber を解約する"
+ },
+ "unsetExpiryTime": {
+  "description": "指定した Subscriber の有効期限を解除する。",
+  "summary": "Subscriber の有効期限を解除する"
+ },
+ "unsetGroup": {
+  "description": "IoT SIM を SIM グループから外します。",
+  "summary": "IoT SIM を SIM グループから外す"
+ },
+ "unsetImeiLock": {
+  "description": "指定した Subscriber の IMEI ロックを解除する。",
+  "summary": "Subscriber の IMEI ロックを解除する"
+ },
+ "updateSpeedClass": {
+  "description": "指定した Subscriber の速度クラスを変更する。",
+  "summary": "Subscriber の速度クラスを更新する"
+ }
+}

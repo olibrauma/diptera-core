@@ -1,0 +1,487 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_scan_qr">Scan</string>
+    <!-- Home with no vSIM at all. The button right below says what to do, so this does not
+         repeat "scan it" but says what scanning will give. -->
+    <string name="empty_home_title">Add a vSIM from a QR code</string>
+    <string name="empty_shown_when_added">Shown once a vSIM is added.</string>
+    <string name="record_countdown_minutes" translatable="false">%1$02d:%2$02d</string>
+    <string name="action_start">Start</string>
+    <string name="record_time_left">Sends in %1$s</string>
+    <!-- State for accessibility. Separate from the button's action (start/stop), it says which state it is in now -->
+    <string name="record_state_running">Recording</string>
+    <string name="record_state_idle">Stopped</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_vsim_drawer">Switch vSIM</string>
+    <!-- The vSIM drawer. Lists registered vSIMs to switch between; the counterpart of Android's [SIMs] screen. -->
+    <string name="drawer_vsim_title" translatable="false">vSIM</string>
+    <!-- Words wrapped in <annotation link="config"> become a link to the connection config screen. -->
+    <string name="drawer_vsim_not_kept_title">vSIMs are not saved on this device</string>
+    <string name="drawer_vsim_not_kept_body">Export the <annotation link="config">connection config</annotation> before closing the app.</string>
+    <!-- The row when a list is empty. Every list says it in the form "No {what}." (matching tags_empty and allowed_ips_empty). -->
+    <string name="drawer_vsim_empty">No vSIMs.</string>
+    <string name="drawer_vsim_add_more">More ways to add</string>
+    <string name="drawer_vsim_create">Create from a key pair</string>
+    <string name="drawer_vsim_add">Add vSIM</string>
+    <!-- The snackbar when "Add" is pressed at capacity. It does not say the number (the limit differs by edition). -->
+    <string name="vsim_full">You\'ve reached the vSIM limit</string>
+    <!-- %1$s is the SIM's name, or the public key if not fetched. -->
+    <string name="drawer_vsim_remove_confirm">Remove</string>
+    <!-- For accessibility. Rows are listed, so it says which one the button unregisters. -->
+    <string name="drawer_vsim_remove_action">Remove %1$s</string>
+    <!-- The metadata service list. Where one operation is actually called. -->
+    <string name="op_run">Run</string>
+    <!-- Field labels come from the API schema. Only a * is added to required ones. -->
+    <string name="op_field_required" translatable="false">%1$s *</string>
+    <string name="op_choice_unset">Not set</string>
+    <string name="field_missing">Required</string>
+    <string name="choice_missing">Choose one</string>
+    <string name="op_row_add">Add row</string>
+    <string name="op_row_remove">Remove this row</string>
+    <string name="op_no_endpoint">The metadata service has no corresponding endpoint, so this cannot run from the device.</string>
+    <string name="op_blocked_no_vsim">No vSIM</string>
+    <string name="op_blocked_offline">Not connected</string>
+    <string name="client_key_regenerate_title">Recreate the key</string>
+    <string name="session_reset_title">Disconnect session</string>
+    <string name="severity_confirm">Confirm</string>
+    <string name="severity_caution">Caution</string>
+    <string name="severity_warning">Warning</string>
+    <string name="severity_danger">Danger</string>
+    <string name="risk_group_may_lose">If the new group has the metadata service off, this device can no longer manage the SIM.</string>
+    <string name="risk_group_lose">This device can no longer manage the SIM. Undoing this requires the console.</string>
+    <string name="risk_never_again">This SIM can never be used again.</string>
+    <string name="risk_comm_stops">The SIM stops communicating, so this device can no longer manage it. Undoing this requires the console.</string>
+    <string name="risk_comm_may_stop">The SIM may stop communicating, leaving this device unable to manage it.</string>
+    <string name="risk_key_regenerate">This device can\'t connect until the new public key is registered in the console.</string>
+    <string name="risk_vsim_remove">To use %1$s again, scan its QR code.</string>
+    <string name="risk_session_reset">The connection is briefly interrupted. In rare cases, it cannot reconnect.</string>
+    <string name="risk_allowed_ips_delete">Traffic to \u201c%1$s\u201d will no longer be routed through the tunnel.</string>
+    <!-- Everything except reads is confirmed. %1$s is the method, %2$s the path called. -->
+    <!-- The QR code exported from the connection config. Its content is the saved wg-quick config itself. -->
+    <string name="config_qr_title">QR code</string>
+    <string name="config_qr_row">Export the connection config as a QR code</string>
+    <string name="config_qr_warning_title">Contains the private key</string>
+    <string name="config_qr_warning_body">Keep it out of sight of others.</string>
+    <string name="config_qr_show">Show</string>
+    <string name="config_qr_hide">Hide</string>
+    <string name="config_qr_boost">Show black on white and brighten the screen</string>
+    <!-- The model emulated. Names are the product names as is. -->
+    <!-- Headings, and what is added to them (badges on locked options and so on). -->
+    <string name="heading_with_badge" translatable="false">%1$s · %2$s</string>
+    <string name="device_row">Device</string>
+    <!-- The snackbar when trying to choose an unavailable device with no unlock prompt. -->
+    <string name="device_unavailable">This device isn\'t available</string>
+    <string name="this_device">This device</string>
+    <string name="this_device_summary">Send the sensors you choose from this device</string>
+    <string name="payload_needs_location">Turn on Location to select this</string>
+    <string name="payload_locked_by_model">Cannot be changed with %1$s</string>
+    <!-- The send interval. Zero units are not shown, so the three are combined into one line. -->
+    <string name="interval_row">Interval</string>
+    <string name="exact_interval_row">Exact interval</string>
+    <string name="exact_interval_on">Sends on time while the device sleeps</string>
+    <string name="exact_interval_off">Sending can be delayed while the device sleeps</string>
+    <string name="interval_hours">%1$d h</string>
+    <string name="interval_minutes">%1$d min</string>
+    <string name="interval_seconds">%1$d s</string>
+    <string name="interval_empty">Enter a number of seconds.</string>
+    <string name="interval_not_a_number">Enter a whole number.</string>
+    <string name="interval_too_short">Use 10 seconds or more.</string>
+    <string name="interval_too_long">Use 86400 seconds (24 hours) or less.</string>
+    <string name="interval_field_label">Seconds</string>
+    <!-- The format. For binary, the server-side parser turns it back into JSON. -->
+    <string name="section_sending">Sending</string>
+    <string name="payload_format_row">Format</string>
+    <string name="payload_format_json" translatable="false">JSON</string>
+    <string name="payload_format_cbor" translatable="false">CBOR</string>
+    <string name="payload_format_msgpack" translatable="false">MessagePack</string>
+    <!-- The route. -->
+    <string name="protocol_row">Protocol</string>
+    <string name="protocol_udp" translatable="false">UDP</string>
+    <string name="protocol_tcp" translatable="false">TCP</string>
+    <string name="protocol_http" translatable="false">HTTP</string>
+    <string name="payload_format_binary">Binary</string>
+    <!-- Things in the body that are not measured values. The model decides them; they cannot be removed. -->
+    <string name="payload_row">Sensors</string>
+    <string name="payload_row_note">What each record contains</string>
+    <string name="section_measurement">Measurement</string>
+    <!-- SIM values shown at the top of the drawer. Neither changes once read. -->
+    <string name="drawer_sim_id" translatable="false">SIM ID</string>
+    <string name="drawer_id_unknown" translatable="false">--</string>
+    <!-- Things in the same section appear and disappear together. -->
+    <string name="section_payload_location">Positioning</string>
+    <string name="section_payload_sensors">Environment</string>
+    <string name="section_payload_record">Device</string>
+    <string name="payload_extra_time">Time</string>
+    <string name="payload_extra_kind">Message type</string>
+    <!-- A reference added to rows: the key name and possible values, from each model's public spec. -->
+    <!-- When the group's binary parser does not fit what is about to be sent.
+         Nothing is said when they fit (correctness is the default; saying so would be noise).
+         The heading is enough; when there is a string to paste, it is added. -->
+    <string name="parser_title">Set up the binary parser</string>
+    <!-- If the metadata service is disabled, the group settings cannot be read at all.
+         Staying silent would make the absence of a warning look like "they fit". -->
+    <string name="metadata_disabled_title">Turn on the metadata service</string>
+    <string name="metadata_disabled_body">The binary parser setting cannot be checked.</string>
+    <string name="payload_format_copy">Copy format</string>
+    <string name="payload_format_copied">Copied</string>
+    <string name="action_save">Save</string>
+    <string name="device_sample_help">Data format</string>
+    <!-- General actions used from any screen -->
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <!-- For accessibility. When there is a badge, its count is announced too -->
+    <string name="action_settings_attention">Settings (needs attention: %1$d)</string>
+    <string name="action_toggle_vsim_title">Switch between name and public key</string>
+    <!-- The phrase on the collapsed line. If even one of the five is missing, "Not satisfied". -->
+    <string name="status_summary_ok">All set</string>
+    <string name="status_summary_trouble">Setup incomplete</string>
+    <string name="status_summary_unknown">Checking setup</string>
+    <!-- Satisfied count / total count -->
+    <string name="status_summary_count" translatable="false">%1$d/%2$d</string>
+    <!-- Bar names. They only say what it is about. Five sit side by side, so in Japanese keep them to
+         4 full-width characters (measured; longer gets truncated with …). -->
+    <string name="status_name_connection">Link</string>
+    <string name="status_name_metadata">Read</string>
+    <string name="status_name_write">Write</string>
+    <string name="status_name_harvest">Store</string>
+    <string name="status_expand">Show details</string>
+    <string name="status_collapse">Collapse</string>
+    <string name="status_msg_connection_ok_body">Connected with the vSIM.</string>
+    <string name="connection_failed">Could not connect</string>
+    <string name="connection_swipe_to_reconnect">Swipe down to reconnect.</string>
+    <string name="connection_allow_vpn_hint">Diptera connects once it is allowed to use the VPN.</string>
+    <string name="action_allow_vpn">Allow VPN</string>
+    <string name="vpn_consent_title">Connect through a VPN</string>
+    <string name="vpn_consent_body">Diptera connects through Android\'s VPN. Only this app\'s traffic is routed through the VPN; other apps are not affected. Android\'s permission screen appears next.</string>
+    <string name="action_continue">Continue</string>
+    <string name="message_vpn_denied">Connecting requires the VPN permission</string>
+    <string name="status_msg_connection_off_body">Check the connection config.</string>
+    <!-- Each settings screen. Disconnected, so no request was sent. Not a failure. -->
+    <!-- The empty state when a settings screen's content could not be read. Where to fix it is the status list at the top. -->
+    <string name="settings_check_incomplete">Check the settings that are not complete.</string>
+    <string name="settings_check_network">Check the network connection.</string>
+    <string name="status_msg_connection_no_vsim_body">No vSIM has been added yet.</string>
+    <string name="status_msg_connection_wait_body">Waiting for the other side to answer. Server values cannot be read until the handshake completes.</string>
+    <string name="status_msg_group_ok_body">In a group.</string>
+    <string name="status_msg_group_off_body">Add the SIM to a group.</string>
+    <string name="status_msg_metadata_ok_body">The metadata service is on.</string>
+    <string name="status_msg_metadata_disabled_body">Turn on the metadata service.</string>
+    <string name="status_msg_harvest_ok_body">Data storage is on.</string>
+    <string name="status_msg_harvest_off_body">Turn on data storage in the group settings.</string>
+    <string name="status_msg_write_ok_body">Writing is on.</string>
+    <string name="status_msg_write_off_body">Turn off read-only for the metadata service.</string>
+    <!-- A row unavailable because something above is stopped. The fix is not here. -->
+    <string name="status_msg_unusable_body">Not available</string>
+    <!-- When truly unknown. Only data storage reaches this. -->
+    <string name="status_msg_unknown_body">Cannot be checked</string>
+    <!-- The message shown instead of opening a write form when read only. -->
+    <string name="write_read_only">The metadata service is read-only</string>
+    <!-- The AllowedIPs screen. Labels are short; the (i) tooltip carries the details. -->
+    <string name="allowed_ips_auto_label">Automatic</string>
+    <string name="allowed_ips_auto_help">About automatic</string>
+    <string name="allowed_ips_auto_help_body">Uses the value read from the metadata service when it is on, and %1$s otherwise.</string>
+    <string name="warn_protection_blocked_by_terminate">Cannot be turned on while the action on expiry is Terminate</string>
+
+    <!--
+      The language this values/ is written in. Used for date formats (weekday names and so on).
+      This is used instead of the device locale: the words on screen are these translations, so
+      weekdays alone in the device language would mix. When adding a translation, set its language tag.
+    -->
+    <string name="locale_tag">en</string>
+
+    <!-- Sent data -->
+    <string name="harvest_empty">Nothing sent yet</string>
+    <string name="harvest_end">No more</string>
+    <!-- Date headings. If the same year as the one shown, record_date_format_same_year. -->
+    <string name="date_format">EEE, MMM d, y</string>
+    <string name="record_date_format_same_year">EEE, MMM d</string>
+    <string name="record_time_format" translatable="false">HH:mm:ss</string>
+    <string name="copied_format">Copied %1$s</string>
+    <string name="record_copy_time">Time</string>
+    <string name="record_copy_json" translatable="false">JSON</string>
+    <string name="record_expand">Expand</string>
+    <string name="record_collapse">Collapse</string>
+    <string name="record_show_fields">Show as icons</string>
+    <string name="record_show_json">Show as JSON</string>
+    <string name="harvest_desc_category">Category</string>
+    <string name="harvest_desc_content_type" translatable="false">Content-Type</string>
+    <!-- Accessibility for icon-only rows. Reads out the received key's name as is. -->
+    <string name="session_desc_created" translatable="false">Created.time</string>
+    <string name="session_desc_ue_ip" translatable="false">ueIpAddress</string>
+    <string name="session_desc_deleted" translatable="false">Deleted.time</string>
+    <string name="session_desc_vpg" translatable="false">vpgId</string>
+    <string name="session_desc_gateway_public" translatable="false">gatewayPublicIpAddress</string>
+    <!-- Spelled exactly as the response keys. Lint's spell check sees dns1 as a typo. -->
+    <string name="session_desc_dns" translatable="false" tools:ignore="Typos">dns0, dns1</string>
+    <string name="session_desc_gateway_private" translatable="false">gatewayPrivateIpAddress</string>
+    <!-- Names of the Connection rows. These are visible, so they are translated. -->
+    <string name="connection_field_session_id">Session ID</string>
+    <string name="connection_field_created">Created</string>
+    <string name="connection_field_ue_ip" translatable="false">vSIM</string>
+    <string name="connection_field_vpg" translatable="false">VPG ID</string>
+    <string name="connection_field_dns" translatable="false">DNS</string>
+    <string name="connection_field_gateway_public">Gateway (public)</string>
+    <string name="connection_field_gateway_private">Gateway (private)</string>
+    <string name="session_online">Online</string>
+    <string name="session_offline">Offline</string>
+    <!-- What went wrong. One phrase per kind :engine returned. -->
+    <string name="problem_unreachable">No response from the server</string>
+    <string name="problem_unreadable">Could not understand the response</string>
+    <string name="problem_config_not_editable">Could not change the settings</string>
+    <string name="problem_reconnected_not_saved">Reconnected, but could not save the settings</string>
+    <string name="problem_keys_not_saved">Created the keys, but could not save them</string>
+    <string name="problem_key_pair_failed">Could not create a key pair</string>
+    <string name="problem_unexpected">Could not complete the operation</string>
+    <string name="problem_not_a_vsim_qr">Scan the QR code of a vSIM</string>
+    <string name="problem_scanner_failed">Couldn\'t read the QR code</string>
+    <!-- On first use, while the scanning module is being fetched. Usable after a short wait. -->
+    <string name="problem_scanner_preparing">The QR scanner is getting ready</string>
+    <string name="problem_scanner_play_services_outdated">Update Google Play services</string>
+    <string name="problem_vsim_not_saved">Not saved (kept until the app closes)</string>
+    <!-- The storage refused the registration (at capacity, capacity cannot be checked, and so on). Not registered for this run either. -->
+    <string name="problem_vsim_rejected">Could not add the vSIM</string>
+    <string name="problem_stored_config_unreadable">Could not read the saved settings</string>
+    <string name="problem_tunnel_connect_failed">Could not connect the tunnel</string>
+    <string name="problem_tunnel_unstable">The tunnel is unstable</string>
+    <string name="problem_tunnel_disconnect_failed">Could not disconnect the tunnel</string>
+    <string name="message_nothing_to_send">Nothing to send</string>
+    <!-- Sending started with location selected, but location permission was not granted. Sending starts. -->
+    <string name="message_location_denied">Sending without location</string>
+    <!-- Location is the only item to send, and location permission was not granted. Sending does not start. -->
+    <string name="message_nothing_without_location">Sending needs location access</string>
+    <!-- The background sending mechanism could not start. Sending continues but pauses when leaving the app. -->
+    <string name="message_background_unavailable">Can\'t send in the background</string>
+    <!-- The snackbar action. Opens this app's settings (permissions and so on). -->
+    <string name="action_open_settings">Settings</string>
+    <!-- Names of sensor kinds to send. -->
+    <string name="sensor_location">Location</string>
+    <string name="sensor_altitude">Altitude</string>
+    <string name="sensor_speed">Speed</string>
+    <string name="sensor_bearing">Bearing</string>
+    <string name="sensor_fix_time">Fix time</string>
+    <string name="sensor_accuracy">Fix accuracy</string>
+    <string name="sensor_battery">Battery</string>
+    <string name="sensor_signal">Signal</string>
+    <string name="sensor_temperature">Temperature</string>
+    <string name="sensor_temperature_help_body">This is the battery temperature, not the air around the phone.</string>
+    <string name="info_about_format">About %1$s</string>
+    <string name="sensor_acceleration">Acceleration</string>
+    <string name="sensor_light">Light</string>
+    <!-- The heading of the section collecting values outside any namespace in group settings. -->
+    <string name="group_section_other">Other</string>
+    <!-- Headings and one-line descriptions of operation groups, shown in settings and the metadata service list. -->
+    <string name="catalog_subscriber_title">Subscriber</string>
+    <string name="catalog_subscriber_subtitle">Line, name, tags, group</string>
+    <string name="catalog_session_title">Session</string>
+    <string name="catalog_session_subtitle">Session history, disconnect</string>
+    <string name="catalog_data_title">Data</string>
+    <string name="catalog_data_subtitle">Sent data, user data</string>
+    <string name="catalog_terminate_title">Termination</string>
+    <string name="catalog_terminate_subtitle">Termination, expiry</string>
+    <string name="catalog_other_title">Other</string>
+    <string name="catalog_other_subtitle">Operations not used with a vSIM</string>
+    <string name="catalog_wireguard_title">Connection config</string>
+    <string name="catalog_wireguard_subtitle">Server key, AllowedIPs</string>
+    <string name="catalog_current_session_title">Session</string>
+    <string name="catalog_current_session_subtitle">Current session, history</string>
+    <!-- common -->
+    <string name="action_back">Back</string>
+    <!-- about -->
+    <string name="about_section_line">Line</string>
+    <string name="term_operator_id">Operator ID</string>
+    <!-- common -->
+    <string name="term_details">Details</string>
+    <!-- about -->
+    <string name="about_details_summary">Speed class, plan, status</string>
+    <string name="about_section_manage">Manage</string>
+    <string name="term_name">Name</string>
+    <string name="about_name_unset">(Not set)</string>
+    <string name="term_tags">Tags</string>
+    <plurals name="count_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <!-- common -->
+    <string name="term_group">Group</string>
+    <string name="group_none">(None)</string>
+    <!-- about -->
+    <string name="about_termination_summary">Expiry, termination protection</string>
+    <string name="about_rename_title">Rename</string>
+    <!-- common -->
+    <!-- about -->
+    <string name="leave_group_confirm">Leave</string>
+    <!-- common -->
+    <!-- about -->
+    <!-- common -->
+    <string name="state_loading">Loading…</string>
+    <!-- about -->
+    <string name="allowed_ips_empty">No AllowedIPs.</string>
+    <string name="allowed_ips_auto_locked">Can\'t be edited while Auto is on</string>
+    <string name="tags_empty">No tags.</string>
+    <string name="tags_add">Add tag</string>
+    <string name="tags_edit_title">Edit tag</string>
+    <!-- common -->
+    <string name="action_delete">Delete</string>
+    <!-- about -->
+    <string name="tags_key">Key</string>
+    <string name="tags_key_reserved">\u201c%1$s\u201d is used for the name, so it cannot be a tag.</string>
+    <string name="tags_value">Value</string>
+    <string name="action_edit_format">Edit %1$s</string>
+    <string name="action_delete_format">Delete %1$s</string>
+    <string name="about_load_failed">Could not get the SIM information</string>
+    <string name="action_decide">OK</string>
+    <string name="action_retry">Retry</string>
+    <!-- terminate -->
+    <string name="terminate_expiry">Expiry</string>
+    <string name="terminate_date">Date</string>
+    <string name="terminate_time">Time</string>
+    <string name="terminate_expiry_action">Action on expiry</string>
+    <string name="expiry_action_do_nothing">Do nothing</string>
+    <string name="expiry_action_delete_session">Delete session</string>
+    <string name="expiry_action_deactivate">Deactivate</string>
+    <string name="expiry_action_suspend">Suspend</string>
+    <string name="terminate_unset">Not set</string>
+    <string name="action_next">Next</string>
+    <string name="terminate_needs_unprotect">Turn off termination protection to select this</string>
+    <string name="terminate_scheduled_at">This SIM will be terminated at %1$s %2$s. This cannot be undone.</string>
+    <string name="terminate_scheduled_on_expiry">This SIM will be terminated on expiry. This cannot be undone.</string>
+    <!-- common -->
+    <string name="title_settings">Settings</string>
+    <!-- terminate -->
+    <string name="terminate_sim_title">Terminate this SIM</string>
+    <string name="terminate_confirm">Terminate</string>
+    <string name="term_termination_protection">Termination protection</string>
+    <!-- wireguard -->
+    <string name="wireguard_section_server">Server</string>
+    <string name="term_endpoint">Endpoint</string>
+    <!-- common -->
+    <string name="term_public_key">Public key</string>
+    <!-- wireguard -->
+    <string name="wireguard_section_client">Client</string>
+    <!-- common -->
+    <string name="term_ip_address">IP address</string>
+    <!-- wireguard -->
+    <string name="wireguard_section_export">Export</string>
+    <string name="wireguard_endpoint_title">Server endpoint</string>
+    <string name="wireguard_endpoint_label">host:port</string>
+    <string name="wireguard_server_key_title">Server public key</string>
+    <string name="wireguard_server_key_label">Public key in base64</string>
+    <string name="wireguard_address_title">This device\'s IP address</string>
+    <string name="wireguard_address_label">address/prefix length</string>
+    <string name="wireguard_allowed_ips_mismatch">AllowedIPs do not match the server\'s value</string>
+    <string name="wireguard_allowed_ips_mismatch_detail">Traffic to destinations not listed here is not routed through the tunnel. Turning on Automatic in AllowedIPs matches the server\'s value.</string>
+    <!-- session -->
+    <string name="session_section_current">Current state</string>
+    <string name="session_state">State</string>
+    <string name="session_section_summary">Summary</string>
+    <string name="term_region">Region</string>
+    <string name="session_section_history">History</string>
+    <!-- common -->
+    <string name="session_recent">Recent sessions</string>
+    <string name="session_recent_note">Older sessions may not appear.</string>
+    <!-- session -->
+    <!-- common -->
+    <string name="empty_none">None</string>
+    <!-- session -->
+    <string name="session_reset_confirm">Disconnect</string>
+    <!-- group -->
+    <string name="group_section_membership">Membership</string>
+    <string name="term_group_id">Group ID</string>
+    <string name="group_leave">Remove from group</string>
+    <string name="group_configuration">Group settings</string>
+    <string name="group_configuration_unreadable">Cannot read</string>
+    <string name="group_change_title">Change group</string>
+    <string name="group_change_confirm">Change</string>
+    <!-- common -->
+    <string name="title_telemetry">Telemetry</string>
+    <string name="title_security_legal">Security &amp; legal</string>
+    <string name="section_security">Security</string>
+    <string name="section_legal">Legal</string>
+    <string name="term_metadata_service">Metadata service</string>
+    <!-- sending -->
+    <string name="legal_licenses">Licenses</string>
+    <string name="legal_licenses_summary">Third-party works included</string>
+    <string name="licenses_section_libraries">Libraries</string>
+    <string name="licenses_api_docs_attribution">The operation descriptions on the <annotation link="metadata">metadata service</annotation> screen are excerpts of the summary and description fields in the Soracom OpenAPI definition (generators/assets/soracom-api.{ja,en}.yaml in soracom-cli). Soracom is a trademark of Soracom, INC.; this app is not an official Soracom app.</string>
+    <string name="licenses_icons_attribution">The icons are Material Symbols converted to Android vector drawables (Copyright Google LLC). Each file\'s header comment has the URL of the original SVG.</string>
+    <!-- client_key -->
+    <string name="client_key_regenerate_confirm">Recreate</string>
+    <string name="client_key_register_title">New public key</string>
+    <string name="client_key_register_message">Register the public key in the console.</string>
+    <!-- allowed_ips -->
+    <string name="allowed_ips_edit_title">Edit destination</string>
+    <string name="allowed_ips_edit_hint">Changes only this destination and reconnects the tunnel.</string>
+    <string name="allowed_ips_add_title">Add destination</string>
+    <string name="allowed_ips_add_hint">For example, 100.127.0.0/16. The tunnel reconnects after adding.</string>
+    <string name="action_add">Add</string>
+    <!-- detail -->
+    <string name="detail_section_network">Network</string>
+    <string name="term_status">Status</string>
+    <string name="term_plan">Plan</string>
+    <string name="term_speed_class">Speed class</string>
+    <string name="term_module_type">Module type</string>
+    <string name="term_serial_number">Serial number</string>
+    <string name="detail_section_device">Device</string>
+    <!-- settings -->
+    <string name="settings_section_app">App</string>
+    <string name="settings_telemetry_summary">Device, measurement, and sending</string>
+    <string name="settings_security_legal_summary">Permissions, licenses</string>
+    <!-- home -->
+    <string name="home_connecting">Connecting</string>
+    <string name="connection_disconnected">Disconnected</string>
+    <string name="connection_connecting">Connecting…</string>
+    <string name="connection_connected">Connected</string>
+    <string name="connection_no_handshake">No response (no handshake from the other side)</string>
+    <string name="connection_incomplete">Connection config incomplete</string>
+    <string name="connection_revoked">Disconnected outside the app</string>
+    <string name="connection_not_permitted">VPN not allowed</string>
+    <string name="connection_error">Error</string>
+    <!-- user_data -->
+    <string name="user_data_json_hint">Saved as JSON</string>
+    <string name="user_data_array_as_json">Arrays cannot be shown as rows, so this is shown as JSON</string>
+    <!-- metadata -->
+    <string name="metadata_response">Response</string>
+    <string name="metadata_empty_response">(Empty response)</string>
+    <!-- session_runs -->
+    <!-- vsim_label -->
+    <string name="vsim_locked">Locked</string>
+    <string name="vsim_name_unknown">Name not yet known</string>
+    <!-- Server errors, rephrased. -->
+    <string name="soracom_error_group_not_found">Group ID not found. Check it in the console.</string>
+    <string name="soracom_error_internal">An error occurred on the server. Check what you entered and try again later.</string>
+    <string name="soracom_error_not_for_virtual">A virtual SIM does not support this operation.</string>
+    <string name="soracom_error_protected">Termination protection is on. Turn it off in the console.</string>
+    <string name="soracom_error_read_only">The metadata service of this group is read-only. Turn off Read-only in the group settings in the console.</string>
+    <string name="soracom_error_metadata_disabled">The metadata service of this group is turned off. Turn it on in the group settings in the console.</string>
+    <string name="soracom_error_no_group">The SIM is not in a group. Add it to a group in the console.</string>
+    <!-- The expiry time. The date is date_format. The locale is locale_tag. -->
+    <string name="expiry_time_format" translatable="false">HH:mm</string>
+    <!-- %1$s is the date, %2$s the time zone ID (Asia/Tokyo and so on). -->
+    <string name="expiry_date_with_zone" translatable="false">%1$s / %2$s</string>
+    <!-- The name of the action "long press to copy the value". Used for accessibility. -->
+    <string name="action_copy">Copy</string>
+    <!-- Words not translated. Shown as spelled in the spec and console screens. -->
+    <string name="term_allowed_ips" translatable="false">AllowedIPs</string>
+    <string name="term_cidr" translatable="false">CIDR</string>
+    <string name="term_imsi" translatable="false">IMSI</string>
+    <string name="term_msisdn" translatable="false">MSISDN</string>
+    <string name="term_apn" translatable="false">APN</string>
+    <string name="term_sim" translatable="false">SIM</string>
+    <string name="term_vsim" translatable="false">vSIM</string>
+    <string name="term_imei" translatable="false">IMEI</string>
+    <string name="term_sim_id" translatable="false">SIM ID</string>
+    <!-- The display for items without a value. This is not copied. -->
+    <string name="value_empty" translatable="false">—</string>
+    <!-- In the license list, what was copied in. This is attribution, so the original names are kept. -->
+    <string name="license_soracom_api">Soracom API</string>
+    <string name="license_material_symbols" translatable="false">Material Symbols</string>
+    <!-- How date and time are joined. %1$s is record_date_format, %2$s record_time_format. -->
+    <string name="record_date_time" translatable="false">%1$s %2$s</string>
+    <!-- The sentence announcing settings progress as one tap area. %1$s is the state, %2$s a count like "5/5". -->
+    <string name="status_summary" translatable="false">%1$s %2$s</string>
+    <!-- Access that background sending uses (BackgroundAccess). Names follow Android settings. -->
+    <string name="settings_permissions_title">Permissions</string>
+    <string name="settings_permissions_summary">Review and change in Android settings</string>
+    <string name="settings_vpn_title">VPN</string>
+    <string name="settings_vpn_permitted">Allowed</string>
+    <string name="settings_vpn_not_permitted">Not allowed</string>
+</resources>

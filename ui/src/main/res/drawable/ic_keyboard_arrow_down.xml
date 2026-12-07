@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Material Symbols "keyboard_arrow_down" (fill1, 24px), Apache License 2.0.
+  https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/keyboard_arrow_down/fill1/24px.svg
+  When expanded, it is rotated 180 degrees to point up (the glyph is symmetric, so it
+  matches keyboard_arrow_up).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <!-- The Symbols viewBox is 0 -960 960 960. Shifted down to fit 0..960. -->
+    <group android:translateY="960">
+        <path android:fillColor="#000000" android:pathData="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+    </group>
+</vector>

@@ -1,0 +1,37 @@
+{
+  "id": "stamped",
+  "order": 20,
+  "name": {"en": "Stamped", "ja": "刻印"},
+  "formats": ["binary"],
+  "protocols": ["udp"],
+  "hints": {
+    "location": {"en": "la, lo absolute; sign in ns, ew"},
+    "battery": {"en": "b (128 charging)"},
+    "fix_time": {"en": "fix hhmmssss (UTC)"},
+    "accuracy": {"en": "r 0 to 65535 (m)"},
+    "report_type": {"en": "k 1"},
+    "time": {"en": "at MMDDhhmmssss (Japan time)"}
+  },
+  "fields": [
+    {"key": "k", "extra": "report_type", "const": 1},
+    {"key": "b", "kind": "battery", "value": "battery_step", "whenPresent": ["battery_step"], "whenCharging": 128},
+    {"key": "at", "extra": "time", "value": "sent_at", "time": {"pattern": "MMddHHmmss", "zone": "Asia/Tokyo", "hundredths": true}},
+    {"key": "fix", "kind": "fix_time", "whenPresent": ["lat", "lon"], "value": "fix_time", "fallback": "sent_at", "time": {"pattern": "HHmmss", "zone": "UTC", "hundredths": true}},
+    {"key": "la", "kind": "location", "whenPresent": ["lat", "lon"], "value": "lat", "convert": "abs"},
+    {"key": "ns", "kind": "location", "whenPresent": ["lat", "lon"], "value": "lat", "sign": ["N", "S"]},
+    {"key": "lo", "kind": "location", "whenPresent": ["lat", "lon"], "value": "lon", "convert": "abs"},
+    {"key": "ew", "kind": "location", "whenPresent": ["lat", "lon"], "value": "lon", "sign": ["E", "W"]},
+    {"key": "r", "kind": "accuracy", "whenPresent": ["lat", "lon"], "value": "accuracy", "convert": "round", "min": 0, "max": 65535}
+  ],
+  "binary": [
+    {"key": "k", "type": "int:8", "const": 1},
+    {"key": "fix", "type": "char:8", "value": "fix_time", "fallback": "sent_at", "time": {"pattern": "HHmmss", "zone": "UTC", "hundredths": true}},
+    {"key": "la", "type": "float:64:little-endian", "kind": "location", "value": "lat", "convert": "abs"},
+    {"key": "ns", "type": "char:1", "value": "lat", "sign": ["N", "S"], "default": "N"},
+    {"key": "lo", "type": "float:64:little-endian", "kind": "location", "value": "lon", "convert": "abs"},
+    {"key": "ew", "type": "char:1", "value": "lon", "sign": ["E", "W"], "default": "E"},
+    {"key": "r", "type": "uint:16:little-endian", "kind": "accuracy", "value": "accuracy", "convert": "round", "min": 0, "max": 65535},
+    {"key": "b", "type": "uint:8", "kind": "battery", "value": "battery_step", "whenCharging": 128},
+    {"key": "at", "type": "char:12", "value": "sent_at", "time": {"pattern": "MMddHHmmss", "zone": "Asia/Tokyo", "hundredths": true}}
+  ]
+}

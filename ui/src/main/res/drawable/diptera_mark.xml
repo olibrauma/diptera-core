@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Diptera's logo (paths in values/diptera_mark.xml). Drawn in the launcher icon's color -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="190.5"
+    android:viewportHeight="190.5">
+    <path
+        android:pathData="@string/diptera_mark_path"
+        android:strokeColor="#065456"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="bevel"
+        android:strokeWidth="8.9574" />
+</vector>

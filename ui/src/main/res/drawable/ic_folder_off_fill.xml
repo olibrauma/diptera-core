@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Material Symbols "folder_off" (fill1, 24px), Apache License 2.0.
+  https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/folder_off/fill1/24px.svg
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <!-- The Symbols viewBox is 0 -960 960 960. Shifted down to fit 0..960. -->
+    <group android:translateY="960">
+        <path android:fillColor="#000000" android:pathData="M871-202 274-800h114l80 80h332q33 0 56.5 23.5T880-640v400q0 11-2 20.5t-7 17.5ZM819-28 687-160H160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800l80 80H128L28-820l56-56L876-84l-57 56Z" />
+    </group>
+</vector>
