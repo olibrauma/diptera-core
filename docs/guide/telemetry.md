@@ -9,7 +9,7 @@ sent, and how. Changes take effect from the next record.
 
 **Device** decides the shape of the data and which formats and protocols are
 available. The first entry, shown with the phone's model name, sends as the phone
-itself, with the sensors you choose. Tap the (i) next to a device to see a sample of the data it sends.
+itself, with the sensors you choose. Tap the info button <!-- icon: info_outline --> next to a device to see a sample of the data it sends.
 
 <!-- slot: devices -->
 <!-- /slot: devices -->

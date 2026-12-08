@@ -71,3 +71,9 @@ an empty replacement. GitHub does not render the comments, so the page reads as
 Diptera Core's guide. Keep each slot a whole paragraph or section, and keep the
 page correct without it. Images go in `docs/guide/images/`; an app replaces one by
 providing a file with the same name. A whole page can be replaced the same way.
+
+To show a control's icon, put `<!-- icon: name -->` next to the words that name it,
+where `name` is the drawable `ui/src/main/res/drawable/ic_<name>.xml` the screen uses:
+`the gear <!-- icon: settings --> at the top right`. GitHub hides the comment, so
+the sentence must name the control without it; an app that publishes the guide
+can show the icon there.

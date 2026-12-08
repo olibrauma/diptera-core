@@ -9,9 +9,9 @@ Long press a value to copy it.
 
 ## The vSIM menu
 
-The vSIM menu (the button at the top left of the home screen) shows the vSIM by its
+The vSIM menu (the <!-- icon: eject_fill --> button at the top left of the home screen) shows the vSIM by its
 name, or by its public key until the name is read, with its SIM ID. To remove it
-from the app, use the remove button on its row. This does not change the SIM in
+from the app, use the remove button <!-- icon: delete --> on its row. This does not change the SIM in
 your Soracom account; to use it again, scan its QR code.
 
 <!-- slot: vsim-switching -->
