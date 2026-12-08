@@ -2,11 +2,11 @@
 
 English | [日本語](README.ja.md)
 
-**An open-source IoT data logger for Android, with Soracom support.**
+**A free and open-source IoT test client for Android, with Soracom support.**
 
-Diptera Core turns an Android phone into an IoT data logger. It measures
-location, battery level and temperature, signal strength, acceleration and
-light, and sends them at the interval you set, through a
+Diptera Core turns an Android phone into an IoT device for testing. It
+measures location, battery level and temperature, signal strength, acceleration,
+and light, and sends them at the interval you set, through a
 [Soracom Arc](https://soracom.io/arc/) virtual SIM (vSIM).
 
 Website: [diptera.olibrauma.com/core](https://diptera.olibrauma.com/core/)

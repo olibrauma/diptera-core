@@ -12,7 +12,7 @@ and [device-definitions.md](../device-definitions.md).
 
 ## What the app does
 
-The app turns an Android phone into an IoT data logger. It measures location,
+The app turns an Android phone into an IoT device for testing. It measures location,
 battery level and temperature, signal strength, acceleration, and light, and sends
 them at the interval you set, through a Soracom Arc virtual SIM (vSIM), to Soracom
 Unified Endpoint. The home screen lists the data that reached Soracom Harvest Data,

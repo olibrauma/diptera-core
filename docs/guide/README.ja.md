@@ -12,7 +12,7 @@
 
 ## できること
 
-このアプリは、Android 端末を IoT データロガーにします。位置、電池の残量と温度、
+このアプリは、Android 端末をテスト用の IoT デバイスにします。位置、電池の残量と温度、
 電波強度、加速度、照度を測定し、設定した間隔で、SORACOM Arc のバーチャル SIM (vSIM)
 を通して SORACOM Unified Endpoint へ送信します。SORACOM Harvest Data に届いたデータは
 ホーム画面に一覧で表示されるため、端末から離れずに到達を確認できます。
