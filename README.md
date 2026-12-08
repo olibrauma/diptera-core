@@ -11,6 +11,8 @@ light, and sends them at the interval you set, through a
 
 Website: [diptera.olibrauma.com/core](https://diptera.olibrauma.com/core/)
 
+User guide: [docs/guide](docs/guide/README.md)
+
 ## Features
 
 - **Connect with one scan.** Scan the QR code of an Arc vSIM. With no QR code,

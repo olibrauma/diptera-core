@@ -10,6 +10,8 @@ Diptera Core は、Android 端末を IoT データロガーにします。位置
 
 ウェブサイト: [diptera.olibrauma.com/ja/core](https://diptera.olibrauma.com/ja/core/)
 
+使い方: [docs/guide](docs/guide/README.ja.md)
+
 ## できること
 
 - **QR コード 1 つで接続。** Arc の vSIM の QR コードを読み取ります。QR コードが

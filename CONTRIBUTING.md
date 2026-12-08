@@ -48,3 +48,26 @@ read results from `AppState`; packages that own facts never read it. The Store
 edition follows the same rule with `store.model`, `store.decision` and
 `StoreEdition`. `ArchitectureTest` (Konsist) fails the build when a change breaks
 these rules.
+
+## The user guide
+
+`docs/guide/` is the user guide, for people using the app rather than building it.
+Each page is `<page>.md` in English and `<page>.ja.md` in Japanese; change both
+together. Describe what is on screen, using the labels from the string resources,
+and update the guide in the same change as the screen.
+
+Write "the app", not the app's name, so that apps built on Diptera Core can publish
+the guide as their own. Where such an app differs, the page has a slot:
+
+```markdown
+<!-- slot: vsim-storage -->
+What Diptera Core does.
+<!-- /slot: vsim-storage -->
+```
+
+An app that publishes the guide replaces the text between the two comments, fills
+an empty slot, or removes the text, such as notes meant only for developers, with
+an empty replacement. GitHub does not render the comments, so the page reads as
+Diptera Core's guide. Keep each slot a whole paragraph or section, and keep the
+page correct without it. Images go in `docs/guide/images/`; an app replaces one by
+providing a file with the same name. A whole page can be replaced the same way.
