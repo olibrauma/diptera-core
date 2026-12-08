@@ -65,8 +65,9 @@ What Diptera Core does.
 <!-- /slot: vsim-storage -->
 ```
 
-An app that publishes the guide replaces the text between the two comments, or
-fills an empty slot. GitHub does not render the comments, so the page reads as
+An app that publishes the guide replaces the text between the two comments, fills
+an empty slot, or removes the text, such as notes meant only for developers, with
+an empty replacement. GitHub does not render the comments, so the page reads as
 Diptera Core's guide. Keep each slot a whole paragraph or section, and keep the
 page correct without it. Images go in `docs/guide/images/`; an app replaces one by
 providing a file with the same name. A whole page can be replaced the same way.

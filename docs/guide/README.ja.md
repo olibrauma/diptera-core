@@ -3,9 +3,12 @@
 [English](README.md) | 日本語
 
 このガイドでは、アプリの使い方を説明します。vSIM の接続、送信内容の設定、記録、
-届いたデータの確認、端末からの SIM の管理を扱います。アプリのビルドやデバイス定義の
-追加については、[README](../../README.ja.md) と
+届いたデータの確認、端末からの SIM の管理を扱います。
+
+<!-- slot: developers -->
+アプリのビルドやデバイス定義の追加については、[README](../../README.ja.md) と
 [device-definitions.md](../device-definitions.md) を参照してください。
+<!-- /slot: developers -->
 
 ## できること
 

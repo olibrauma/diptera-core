@@ -3,9 +3,12 @@
 English | [日本語](README.ja.md)
 
 This guide explains how to use the app: connecting a vSIM, choosing what to send,
-recording, checking what arrived, and managing the SIM from the phone. For building
-the app or adding device definitions, see the [README](../../README.md) and
-[device-definitions.md](../device-definitions.md).
+recording, checking what arrived, and managing the SIM from the phone.
+
+<!-- slot: developers -->
+For building the app or adding device definitions, see the [README](../../README.md)
+and [device-definitions.md](../device-definitions.md).
+<!-- /slot: developers -->
 
 ## What the app does
 
