@@ -2,9 +2,9 @@
 
 [English](README.md) | 日本語
 
-**SORACOM に対応した、オープンソースの Android 向け IoT データロガーです。**
+**SORACOM に対応した、自由・オープンソースの Android 向け IoT テストクライアントです。**
 
-Diptera Core は、Android 端末を IoT データロガーにします。位置、電池の残量と温度、
+Diptera Core は、Android 端末をテスト用の IoT デバイスにします。位置、電池の残量と温度、
 電波の強さ、加速度、照度を測り、決めた間隔で
 [SORACOM Arc](https://soracom.jp/services/arc/) のバーチャル SIM (vSIM) を通して送ります。
 
