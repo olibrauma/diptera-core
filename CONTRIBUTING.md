@@ -79,6 +79,11 @@ Android's settings. A table that lists a screen's items names them in its headin
 and needs no brackets. Keep a bracket from running into a parenthesis, which
 Markdown reads as a link: `[Settings] (the gear at the top right)`.
 
+Set a note apart with GitHub's alert syntax: `> [!NOTE]` for something worth knowing,
+and `> [!WARNING]` for what can cost money or lose data. An app that publishes the
+guide may also offer `> [!CALLOUT]` in its own pages; GitHub shows that one as a
+plain quote, so Core's pages do not use it.
+
 To show a control's icon, put `<!-- icon: name -->` where it appears, where `name`
 is the drawable `ui/src/main/res/drawable/ic_<name>.xml` the screen uses. A control
 with a label takes the icon inside its brackets, before the label:

@@ -29,9 +29,10 @@
 - 送信データの一覧表示と、アプリからの SIM の設定変更には、SORACOM Air の
   メタデータサービスと SORACOM Harvest Data を有効にしたグループ
 
-SORACOM の利用料金は、SORACOM との契約に基づいて請求されます。
+> [!WARNING]
+> SORACOM の利用料金は、SORACOM との契約に基づいて請求されます。
 
-## ページ
+## 目次
 
 1. [はじめに](getting-started.ja.md): vSIM を登録して接続する
 2. [設定の状態](setup-status.ja.md): 5 つの確認項目の意味と、設定の完了のしかた

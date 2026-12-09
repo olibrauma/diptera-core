@@ -30,9 +30,10 @@ resumes when you return.
 - To list sent data and to change SIM settings from the app: a group with the
   Soracom Air metadata service and Soracom Harvest Data turned on
 
-Soracom usage fees are billed under your agreement with Soracom.
+> [!WARNING]
+> Soracom usage fees are billed under your agreement with Soracom.
 
-## Pages
+## Contents
 
 1. [Getting started](getting-started.md): add a vSIM and connect
 2. [Setup status](setup-status.md): what the five checks mean and how to complete them
