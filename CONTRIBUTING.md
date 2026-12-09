@@ -80,7 +80,8 @@ and needs no brackets. Keep a bracket from running into a parenthesis, which
 Markdown reads as a link: `[Settings] (the gear at the top right)`.
 
 Set a note apart with GitHub's alert syntax: `> [!NOTE]` for something worth knowing,
-and `> [!WARNING]` for what can cost money or lose data.
+`> [!TIP]` for a way to do something better or more easily, and `> [!WARNING]` for
+what can cost money or lose data.
 
 To show a control's icon, put `<!-- icon: name -->` where it appears, where `name`
 is the drawable `ui/src/main/res/drawable/ic_<name>.xml` the screen uses. A control
