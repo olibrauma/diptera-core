@@ -2,12 +2,12 @@
 
 English | [日本語](telemetry.ja.md)
 
-**Settings** > **Telemetry** decides what each record contains, how often it is
+[Settings] > [Telemetry] decides what each record contains, how often it is
 sent, and how. Changes take effect from the next record.
 
 ## Device
 
-**Device** decides the shape of the data and which formats and protocols are
+[Device] decides the shape of the data and which formats and protocols are
 available. The first entry, shown with the phone's model name, sends as the phone
 itself, with the sensors you choose. Tap the info button <!-- icon: info_outline --> next to a device to see a sample of the data it sends.
 
@@ -18,7 +18,7 @@ itself, with the sensors you choose. Tap the info button <!-- icon: info_outline
 
 ### Sensors
 
-**Sensors** lists what each record contains, in three sections:
+[Sensors] lists what each record contains, in three sections:
 
 | Section | Items |
 |---|---|
@@ -28,14 +28,14 @@ itself, with the sensors you choose. Tap the info button <!-- icon: info_outline
 
 Each item shows its key and the range of its values. A few notes:
 
-- **Location** needs location access. With Location turned off on the phone,
+- [Location] needs location access. With Location turned off on the phone,
   positioning items cannot be selected. If location access is denied when you
   start recording, the app sends without location; if location is all there is to
   send, it does not start.
-- **Altitude** and **bearing** may be missing from a fix (for example, bearing
+- [Altitude] and [Bearing] may be missing from a fix (for example, bearing
   while stationary).
-- **Temperature** is the battery temperature, not the air around the phone.
-- **Battery** is sent as -1 while charging. **Signal** is 0 to 4, and -1 when out
+- [Temperature] is the battery temperature, not the air around the phone.
+- [Battery] is sent as -1 while charging. [Signal] is 0 to 4, and -1 when out
   of service.
 - Every record also contains the time it was sent. A device may add fixed fields
   that cannot be removed.
@@ -52,9 +52,9 @@ number of seconds; the app shows it in hours, minutes, and seconds.
 
 | Setting | Choices |
 |---|---|
-| **Format** | JSON, CBOR, or MessagePack (some devices also offer Binary) |
-| **Protocol** | UDP, TCP, or HTTP |
-| **Endpoint** | Decided by the protocol: Soracom Unified Endpoint (`uni.soracom.io`) |
+| [Format] | JSON, CBOR, or MessagePack (some devices also offer Binary) |
+| [Protocol] | UDP, TCP, or HTTP |
+| [Endpoint] | Decided by the protocol: Soracom Unified Endpoint (`uni.soracom.io`) |
 
 When a device offers only one format or protocol, it is shown but cannot be
 changed.
@@ -72,7 +72,7 @@ format and protocol:
 | MessagePack | `@msgpack` |
 | Binary | The device's format string, shown in the app |
 
-When the group's setting does not match, the app shows **Set up the binary parser**
-below **Sending**, with the string to set. Tap **Copy format** and paste it in the
+When the group's setting does not match, the app shows [Set up the binary parser]
+below [Sending], with the string to set. Tap [Copy format] and paste it in the
 group settings in the console. If the metadata service is off, the app cannot read
 the setting and says so instead.

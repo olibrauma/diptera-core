@@ -2,9 +2,9 @@
 
 English | [日本語](sim.ja.md)
 
-The **vSIM** section of **Settings** manages the selected vSIM through the
-metadata service: **Connection config**, **Subscriber**, and **Session**. Reading
-needs **Read** in the [setup status](setup-status.md); changing needs **Write**.
+The [vSIM] section of [Settings] manages the selected vSIM through the
+metadata service: [Connection config], [Subscriber], and [Session]. Reading
+needs [Read] in the [setup status](setup-status.md); changing needs [Write].
 Long press a value to copy it.
 
 ## The vSIM menu
@@ -30,26 +30,26 @@ your Soracom account; to use it again, scan its QR code.
 
 ### Group
 
-**Group** shows the group ID and the group settings as the metadata service
-returns them. **Change group** moves the SIM to another group by its ID;
-**Remove from group** takes it out. If the SIM leaves the group, or moves to a group
+[Group] shows the group ID and the group settings as the metadata service
+returns them. [Change group] moves the SIM to another group by its ID;
+[Remove from group] takes it out. If the SIM leaves the group, or moves to a group
 whose metadata service is off, the phone can no longer manage it, and undoing that
 requires the console.
 
 ### Termination
 
-- **Expiry**: a date and time, and the **Action on expiry**: do nothing, delete
+- [Expiry] sets a date and time, and the [Action on expiry]: do nothing, delete
   session, deactivate, suspend, or terminate.
-- **Termination protection**: while it is on, the SIM cannot be terminated. It
+- [Termination protection] keeps the SIM from being terminated while it is on. It
   cannot be turned on while the action on expiry is terminate.
-- **Terminate this SIM**: available only with termination protection off. A
+- [Terminate this SIM] is available only with termination protection off. A
   terminated SIM can never be used again.
 
 ## Session
 
-**Session** shows whether the SIM is online, the current session (session ID,
+[Session] shows whether the SIM is online, the current session (session ID,
 creation time, VPG ID, region, the vSIM's IP address, gateways, and DNS) and recent
-sessions. Older sessions may not appear. **Disconnect session** briefly interrupts
+sessions. Older sessions may not appear. [Disconnect session] briefly interrupts
 the connection; in rare cases it cannot reconnect.
 
 ## Confirmations
@@ -66,7 +66,7 @@ they are to undo:
 
 ## Metadata service
 
-**Settings** > **Security & legal** > **Licenses** links to the metadata service
+[Settings] > [Security & legal] > [Licenses] links to the metadata service
 list, which shows every operation the metadata service exposes for the SIM, with
 the descriptions from the Soracom API reference, and can run them. Some operations
-do not apply to virtual SIMs and are grouped under **Other**.
+do not apply to virtual SIMs and are grouped under [Other].

@@ -72,8 +72,17 @@ Diptera Core's guide. Keep each slot a whole paragraph or section, and keep the
 page correct without it. Images go in `docs/guide/images/`; an app replaces one by
 providing a file with the same name. A whole page can be replaced the same way.
 
-To show a control's icon, put `<!-- icon: name -->` next to the words that name it,
-where `name` is the drawable `ui/src/main/res/drawable/ic_<name>.xml` the screen uses:
-`the gear <!-- icon: settings --> at the top right`. GitHub hides the comment, so
-the sentence must name the control without it; an app that publishes the guide
-can show the icon there.
+Write the words the app shows in square brackets: buttons, menu items, setting
+names, status, and messages, as in `[Settings] > [Telemetry]` or `shows [All set]`.
+The same goes for the words of other screens the guide sends people to, such as
+Android's settings. A table that lists a screen's items names them in its heading
+and needs no brackets. Keep a bracket from running into a parenthesis, which
+Markdown reads as a link: `[Settings] (the gear at the top right)`.
+
+To show a control's icon, put `<!-- icon: name -->` where it appears, where `name`
+is the drawable `ui/src/main/res/drawable/ic_<name>.xml` the screen uses. A control
+with a label takes the icon inside its brackets, before the label:
+`[<!-- icon: qr_code_scanner --> Scan]`. A control with only an icon is named in
+words, with the icon next to them: `the gear <!-- icon: settings --> at the top
+right`. GitHub hides the comment, so the sentence must name the control without it;
+an app that publishes the guide can show the icon there.

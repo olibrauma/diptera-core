@@ -17,14 +17,14 @@ sent data or manage the SIM. [Setup status](setup-status.md) shows what is missi
 
 ## 2. Add the vSIM to the app
 
-1. Open the app. With no vSIM, the home screen shows **Add a vSIM from a QR code**.
-2. Tap <!-- icon: qr_code_scanner --> **Scan** and point the camera at the QR code from the console.
+1. Open the app. With no vSIM, the home screen shows [Add a vSIM from a QR code].
+2. Tap [<!-- icon: qr_code_scanner --> Scan] and point the camera at the QR code from the console.
 
 The first scan can take a moment while the QR code scanner gets ready. If the app
-reports **Update Google Play services**, update it from Google Play and try again.
+reports [Update Google Play services], update it from Google Play and try again.
 
 The vSIM menu (the <!-- icon: eject_fill --> button at the top left of the home screen) lists the added vSIM
-and has <!-- icon: add --> **Add vSIM**.
+and has [<!-- icon: add --> Add vSIM].
 <!-- slot: vsim-count -->
 The app holds one vSIM at a time. To use another, remove the current one in the
 vSIM menu, then add the new one.
@@ -34,8 +34,8 @@ vSIM menu, then add the new one.
 
 If you cannot display a QR code, create the key pair on the phone instead:
 
-1. In the vSIM menu, tap **More ways to add**, then **Create from a key pair**.
-2. Open **Settings** > **Connection config**. Enter the server endpoint, the server
+1. In the vSIM menu, tap [More ways to add], then [Create from a key pair].
+2. Open [Settings] > [Connection config]. Enter the server endpoint, the server
    public key, and this device's IP address, as shown in the console.
 3. Register the client public key shown on the same screen in the console. Long
    press the key to copy it.
@@ -46,14 +46,14 @@ See [Connection config](connection-config.md) for each item.
 
 The app connects through Android's VPN. Only the app's own traffic goes through
 it; other apps are not affected. The first time, the app explains this and Android
-asks for permission. Tap **Continue**, then allow it.
+asks for permission. Tap [Continue], then allow it.
 
-If you decline, the home screen shows **Allow VPN**. Tap it to ask again.
+If you decline, the home screen shows [Allow VPN]. Tap it to ask again.
 
 ## 4. Check the connection
 
-When the vSIM is connected, the home screen is ready to record. Open **Settings**
-(the gear <!-- icon: settings --> at the top right) to see the setup status at the top. **All set** means
+When the vSIM is connected, the home screen is ready to record. Open [Settings]
+(the gear <!-- icon: settings --> at the top right) to see the setup status at the top. [All set] means
 the vSIM is connected and the group is ready; otherwise, see
 [Setup status](setup-status.md).
 
@@ -63,7 +63,7 @@ the vSIM is connected and the group is ready; otherwise, see
 **vSIMs are not saved on the phone.** When the app is closed, the vSIM is gone and
 must be added again. A vSIM added from a QR code can be added again by scanning the
 same QR code. For a vSIM created from a key pair, export its connection config as a
-QR code before closing the app (**Settings** > **Connection config** > **Export**).
+QR code before closing the app ([Settings] > [Connection config] > [Export]).
 The QR code contains the private key; keep it out of sight of others.
 <!-- /slot: vsim-storage -->
 
