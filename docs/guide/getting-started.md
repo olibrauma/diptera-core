@@ -23,18 +23,18 @@ sent data or manage the SIM. [Setup status](setup-status.md) shows what is missi
 The first scan can take a moment while the QR code scanner gets ready. If the app
 reports [Update Google Play services], update it from Google Play and try again.
 
-The vSIM menu (the <!-- icon: eject_fill --> button at the top left of the home screen) lists the added vSIM
+The Eject screen (the <!-- icon: eject_fill --> button at the top left of the home screen) lists the added vSIM
 and has [<!-- icon: add --> Add vSIM].
 <!-- slot: vsim-count -->
 The app holds one vSIM at a time. To use another, remove the current one in the
-vSIM menu, then add the new one.
+Eject screen, then add the new one.
 <!-- /slot: vsim-count -->
 
 ### Without a QR code
 
 If you cannot display a QR code, create the key pair on the phone instead:
 
-1. In the vSIM menu, tap [More ways to add], then [Create from a key pair].
+1. In the Eject screen, tap [More ways to add], then [Create from a key pair].
 2. Open [Settings] > [Connection config]. Enter the server endpoint, the server
    public key, and this device's IP address, as shown in the console.
 3. Register the client public key shown on the same screen in the console. Long

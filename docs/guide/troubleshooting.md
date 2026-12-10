@@ -23,7 +23,7 @@ the first thing to fix. Pull down on any screen to check again.
 | [Couldn't read the QR code] | Brighten the screen showing it, and hold the phone steady. |
 | [The QR code scanner is getting ready] | The scanner is being downloaded on first use. Wait a moment and try again. |
 | [Update Google Play services] | Update Google Play services from Google Play. |
-| [You've reached the vSIM limit] | Remove a vSIM from the vSIM menu, then add the new one. |
+| [You've reached the vSIM limit] | Remove a vSIM in the Eject screen, then add the new one. |
 
 ## Sending
 

@@ -7,10 +7,13 @@ metadata service: [Connection config], [Subscriber], and [Session]. Reading
 needs [Read] in the [setup status](setup-status.md); changing needs [Write].
 Long press a value to copy it.
 
-## The vSIM menu
+## The Eject screen
 
-The vSIM menu (the <!-- icon: eject_fill --> button at the top left of the home screen) shows the vSIM by its
-name, or by its public key until the name is read, with its SIM ID. To remove it
+The Eject screen (the <!-- icon: eject_fill --> button at the top left of the home screen) is named after
+pulling the SIM tray out of a phone: while it is open, the vSIM is disconnected, and it connects again when
+the screen closes.
+
+The Eject screen shows the vSIM by its name, or by its public key until the name is read, with its SIM ID. To remove it
 from the app, use the remove button <!-- icon: delete --> on its row. This does not change the SIM in
 your Soracom account; to use it again, scan its QR code.
 
