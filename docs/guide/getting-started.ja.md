@@ -19,13 +19,13 @@
 
 1. アプリを開きます。vSIM がないとき、ホーム画面に [QR コードから vSIM を登録] と
    表示されます。
-2. [<!-- icon: qr_code_scanner --> スキャン] をタップし、コンソールに表示した QR コードにカメラを向けます。
+2. [<!-- icon: qr_code_scanner -->スキャン] をタップし、コンソールに表示した QR コードにカメラを向けます。
 
 初めて読み取るときは、QR コードスキャナーの準備に少し時間がかかります。
 [Google Play 開発者サービスを更新してください] と表示されたら、Google Play で更新して
 からやり直してください。
 
-Eject 画面 (ホーム画面の左上の<!-- icon: eject_fill -->ボタン) には、登録した vSIM と [<!-- icon: add --> vSIM を追加] が
+Eject 画面 (ホーム画面の左上のボタン<!-- icon: eject_fill -->) には、登録した vSIM と [<!-- icon: add -->vSIM を追加] が
 表示されます。
 <!-- slot: vsim-count -->
 このアプリが一度に持てる vSIM は 1 つです。別の vSIM を使うときは、Eject 画面で
