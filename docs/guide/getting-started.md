@@ -34,7 +34,7 @@ Eject screen, then add the new one.
 
 If you cannot display a QR code, create the key pair on the phone instead:
 
-1. In the Eject screen, tap [More ways to add], then [Create from a key pair].
+1. In the Eject screen, tap the <!-- icon: keyboard_arrow_down -->trailing button at the end of [Add vSIM], then [Create from a key pair].
 2. Open [Settings] > [Connection config]. Enter the server endpoint, the server
    public key, and this device's IP address, as shown in the console.
 3. Register the client public key shown on the same screen in the console. Long

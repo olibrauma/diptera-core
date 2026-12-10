@@ -99,7 +99,8 @@ with a label takes the icon inside its brackets, before the label:
 `[<!-- icon: qr_code_scanner -->Scan]`. A control with only an icon is called by a
 name the guide gives it, with the icon right before the name:
 `the <!-- icon: eject_fill -->Eject button`. Keep each name the same on every page:
-the Eject button, the Settings button, the Info button, the Remove button, and the Record button. An icon
+the Eject button, the Settings button, the Info button, the Remove button, the Record button, and the trailing button,
+the narrow part at the end of a split button, as Material 3 calls it. An icon
 never has a space after it, in any language; elsewhere, space the text as if the
 icon were not there. GitHub hides the comment, so the sentence must name the control
 without it; an app that publishes the guide can show the icon there.
