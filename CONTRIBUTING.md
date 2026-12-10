@@ -86,7 +86,10 @@ connection config, keys included"; not "(see [Plans](plans.md))" but "See
 where an abbreviation is introduced, as in "virtual SIM (vSIM)".
 
 Set a note apart with GitHub's alert syntax: `> [!NOTE]` for something worth knowing,
-and `> [!WARNING]` for what can cost money or lose data.
+such as what an action leaves untouched, and `> [!WARNING]` for what can cost money,
+lose data, lose the connection or control of the SIM, or not be undone, and for
+handling the private key. Keep the alert to the point itself; the steps stay in the
+text around it.
 
 To show a control's icon, put `<!-- icon: name -->` where it appears, where `name`
 is the drawable `ui/src/main/res/drawable/ic_<name>.xml` the screen uses. A control

@@ -33,13 +33,18 @@ match the server's value]. Turning on [Automatic] makes them match.
 
 ## Recreating the key
 
-[Recreate the key] under [Client] creates a new key pair. The phone cannot
-connect until the new public key is registered in the console; the app shows the
-new key to copy.
+[Recreate the key] under [Client] creates a new key pair. The app shows the new
+public key to copy.
+
+> [!WARNING]
+> The phone cannot connect until the new public key is registered in the console.
 
 ## Exporting as a QR code
 
 [Export the connection config as a QR code] shows the configuration as a QR code,
-for adding the vSIM again or on another device. **The QR code contains the private
-key.** Show it only where no one else can see it, and hide it when done. [Show
-black on white and brighten the screen] makes it easier to scan.
+for adding the vSIM again or on another device. [Show black on white and brighten
+the screen] makes it easier to scan.
+
+> [!WARNING]
+> The QR code contains the private key. Show it only where no one else can see it,
+> and hide it when done.

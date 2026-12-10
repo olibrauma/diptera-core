@@ -14,9 +14,13 @@ screen is named after pulling the SIM tray out of a phone: while it is open, the
 the screen closes.
 
 The Eject screen shows the vSIM by its name, or by its public key until the name is read, with its SIM ID. To remove it
-from the app, use the <!-- icon: delete -->Remove button on its row. This deletes only the vSIM's
-connection config saved on this phone, keys included. The SIM in your Soracom account is not terminated,
-and its status does not change. To use it again, scan its QR code.
+from the app, use the <!-- icon: delete -->Remove button on its row. To use it again, scan its
+QR code.
+
+> [!NOTE]
+> Removing a vSIM deletes only its connection config saved on this phone, keys
+> included. The SIM in your Soracom account is not terminated, and its status does
+> not change.
 
 <!-- slot: vsim-switching -->
 <!-- /slot: vsim-switching -->
@@ -36,9 +40,11 @@ and its status does not change. To use it again, scan its QR code.
 
 [Group] shows the group ID and the group settings as the metadata service
 returns them. [Change group] moves the SIM to another group by its ID;
-[Remove from group] takes it out. If the SIM leaves the group, or moves to a group
-whose metadata service is off, the phone can no longer manage it, and undoing that
-requires the console.
+[Remove from group] takes it out.
+
+> [!WARNING]
+> If the SIM leaves the group, or moves to a group whose metadata service is off,
+> the phone can no longer manage it. Undoing that requires the console.
 
 ### Termination
 
@@ -46,15 +52,20 @@ requires the console.
   session, deactivate, suspend, or terminate.
 - [Termination protection] keeps the SIM from being terminated while it is on. It
   cannot be turned on while the action on expiry is terminate.
-- [Terminate this SIM] is available only with termination protection off. A
-  terminated SIM can never be used again.
+- [Terminate this SIM] is available only with termination protection off.
+
+> [!WARNING]
+> A terminated SIM can never be used again.
 
 ## Session
 
 [Session] shows whether the SIM is online, the current session, and recent
 sessions. Session information includes the session ID, creation time, VPG ID,
 region, the vSIM's IP address, gateways, and DNS. Older sessions may not appear. [Disconnect session] briefly interrupts
-the connection; in rare cases it cannot reconnect.
+the connection.
+
+> [!WARNING]
+> In rare cases, the phone cannot reconnect after a session is disconnected.
 
 ## Confirmations
 
