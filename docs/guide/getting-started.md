@@ -23,8 +23,8 @@ sent data or manage the SIM. [Setup status](setup-status.md) shows what is missi
 The first scan can take a moment while the QR code scanner gets ready. If the app
 reports [Update Google Play services], update it from Google Play and try again.
 
-The Eject screen (the <!-- icon: eject_fill -->Eject button at the top left of the home screen) lists the added vSIM
-and has [<!-- icon: add -->Add vSIM].
+Tap the <!-- icon: eject_fill -->Eject button at the top left of the home screen to open the Eject screen. The Eject
+screen lists the added vSIM and has [<!-- icon: add -->Add vSIM].
 <!-- slot: vsim-count -->
 The app holds one vSIM at a time. To use another, remove the current one in the
 Eject screen, then add the new one.
@@ -52,8 +52,8 @@ If you decline, the home screen shows [Allow VPN]. Tap it to ask again.
 
 ## 4. Check the connection
 
-When the vSIM is connected, the home screen is ready to record. Open [Settings]
-(the <!-- icon: settings -->Settings button at the top right) to see the setup status at the top. [All set] means
+When the vSIM is connected, the home screen is ready to record. Tap the
+<!-- icon: settings -->Settings button at the top right to open [Settings]. The setup status is at the top of [Settings]. [All set] means
 the vSIM is connected and the group is ready; otherwise, see
 [Setup status](setup-status.md).
 

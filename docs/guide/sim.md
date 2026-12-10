@@ -9,8 +9,8 @@ Long press a value to copy it.
 
 ## The Eject screen
 
-The Eject screen (the <!-- icon: eject_fill -->Eject button at the top left of the home screen) is named after
-pulling the SIM tray out of a phone: while it is open, the vSIM is disconnected, and it connects again when
+Tap the <!-- icon: eject_fill -->Eject button at the top left of the home screen to open the Eject screen. The Eject
+screen is named after pulling the SIM tray out of a phone: while it is open, the vSIM is disconnected, and it connects again when
 the screen closes.
 
 The Eject screen shows the vSIM by its name, or by its public key until the name is read, with its SIM ID. To remove it
