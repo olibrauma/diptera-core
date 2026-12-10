@@ -4,10 +4,10 @@ English | [日本語](recording.ja.md)
 
 ## Record
 
-The record button on the home screen starts and stops sending. Tap [Start]: the
+The <!-- icon: adjust -->Record button on the home screen starts and stops sending. Tap the <!-- icon: adjust -->Record button: the
 app sends the first record as soon as the sensors have their first values, then
 one at each interval, and the button shows the time until the next one, as in [Sends in
-00:42]. Tap [Stop] to stop. While the vSIM is not connected, nothing is sent;
+00:42]. Tap [<!-- icon: stop_circle -->Stop] on the button to stop. While the vSIM is not connected, nothing is sent;
 the interval is kept, and sending continues once it reconnects.
 
 If the app cannot start, it says why: [Nothing to send] when no sensor is
@@ -18,7 +18,7 @@ selected, or a request for location access when location is all there is to send
 
 Sending continues only while the app is open. When you switch to another app or
 turn off the screen, sending pauses; when you return, it resumes without tapping
-[Start] again. The vSIM stays connected in the meantime.
+the <!-- icon: adjust -->Record button again. The vSIM stays connected in the meantime.
 <!-- /slot: background -->
 
 ## Sent data
