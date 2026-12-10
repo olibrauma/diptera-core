@@ -34,6 +34,8 @@
 
 ## 目次
 
+<!-- slot: pages-start -->
+<!-- /slot: pages-start -->
 1. [はじめに](getting-started.ja.md): vSIM を登録して接続する
 2. [設定の状態](setup-status.ja.md): 5 つの確認項目の意味と、設定の完了のしかた
 3. [テレメトリ](telemetry.ja.md): デバイス、センサー、間隔、形式、プロトコル

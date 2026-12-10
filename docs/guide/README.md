@@ -35,6 +35,8 @@ resumes when you return.
 
 ## Contents
 
+<!-- slot: pages-start -->
+<!-- /slot: pages-start -->
 1. [Getting started](getting-started.md): add a vSIM and connect
 2. [Setup status](setup-status.md): what the five checks mean and how to complete them
 3. [Telemetry](telemetry.md): device, sensors, interval, format, and protocol
