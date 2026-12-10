@@ -65,11 +65,8 @@ region, the vSIM's IP address, gateways, and DNS. Older sessions may not appear.
 the connection.
 
 > [!WARNING]
-> Disconnecting a session makes Soracom establish a new one, and the WireGuard
-> connection information may change with it: when the SIM starts or stops using a
-> VPG, or when a problem occurs on Soracom's side. If it changes, the phone cannot
-> connect until you check the new values in the console and update the
-> [connection config](connection-config.md) to match.
+> Disconnecting a session may change the connection information. The phone then cannot
+> connect until the [connection config](connection-config.md) matches it.
 
 ## Confirmations
 
