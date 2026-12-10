@@ -79,10 +79,3 @@ they are to undo:
 | Caution | Changing the group, disconnecting the session, removing a vSIM from the app |
 | Warning | Leaving the group, recreating the key |
 | Danger | Terminating the SIM |
-
-## Metadata service
-
-[Settings] > [Security & legal] > [Licenses] links to the metadata service
-list, which shows every operation the metadata service exposes for the SIM, with
-the descriptions from the Soracom API reference, and can run them. Some operations
-do not apply to virtual SIMs and are grouped under [Other].
