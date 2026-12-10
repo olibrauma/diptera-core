@@ -37,7 +37,7 @@ Without them, the home screen shows what to set up instead. [Nothing sent yet]
 means no data has been stored for this vSIM.
 
 > [!NOTE]
-> Data sent before Harvest Data was turned on is not listed.
+> Data sent while Harvest Data is off is not stored, so it is not listed.
 
 Data in other formats is
 listed as the binary parser decoded it. See [Telemetry](telemetry.md#binary-parser).
