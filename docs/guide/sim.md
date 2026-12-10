@@ -65,7 +65,11 @@ region, the vSIM's IP address, gateways, and DNS. Older sessions may not appear.
 the connection.
 
 > [!WARNING]
-> In rare cases, the phone cannot reconnect after a session is disconnected.
+> Disconnecting a session makes Soracom establish a new one, and the WireGuard
+> connection information may change with it: when the SIM starts or stops using a
+> VPG, or when a problem occurs on Soracom's side. If it changes, the phone cannot
+> connect until you check the new values in the console and update the
+> [connection config](connection-config.md) to match.
 
 ## Confirmations
 
