@@ -4,7 +4,7 @@ English | [日本語](setup-status.ja.md)
 
 The top of [Settings] shows whether everything the app uses is ready. Collapsed,
 it shows one line: [All set], [Setup incomplete], or [Checking setup], with the
-number of checks passed (for example, 4/5). Tap it to see each check. The gear<!-- icon: settings --> on
+number of checks passed (for example, 4/5). Tap it to see each check. The <!-- icon: settings -->Settings button on
 the home screen shows a badge while something needs attention.
 
 The checks depend on each other from top to bottom. When one fails, the ones below

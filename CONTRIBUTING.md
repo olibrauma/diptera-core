@@ -85,8 +85,10 @@ and `> [!WARNING]` for what can cost money or lose data.
 To show a control's icon, put `<!-- icon: name -->` where it appears, where `name`
 is the drawable `ui/src/main/res/drawable/ic_<name>.xml` the screen uses. A control
 with a label takes the icon inside its brackets, before the label:
-`[<!-- icon: qr_code_scanner -->Scan]`. A control with only an icon is named in
-words, with the icon right after them: `the gear<!-- icon: settings --> at the top
-right`. An icon never has a space between it and the words it belongs to, in any
-language. GitHub hides the comment, so the sentence must name the control without
-it; an app that publishes the guide can show the icon there.
+`[<!-- icon: qr_code_scanner -->Scan]`. A control with only an icon is called by a
+name the guide gives it, with the icon right before the name:
+`the <!-- icon: eject_fill -->Eject button`. Keep each name the same on every page:
+the Eject button, the Settings button, the Info button, and the Remove button. An icon
+never has a space after it, in any language; elsewhere, space the text as if the
+icon were not there. GitHub hides the comment, so the sentence must name the control
+without it; an app that publishes the guide can show the icon there.
