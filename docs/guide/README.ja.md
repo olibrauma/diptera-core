@@ -24,7 +24,7 @@
 
 ## 必要なもの
 
-- Android 8.0 以降と、Google Play 開発者サービス (QR コードの読み取りに使います)
+- Android 8.0 以降と、QR コードの読み取りに使う Google Play 開発者サービス
 - Arc の vSIM がある SORACOM のアカウント
 - 送信データの一覧表示と、アプリからの SIM の設定変更には、SORACOM Air の
   メタデータサービスと SORACOM Harvest Data を有効にしたグループ

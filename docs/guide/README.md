@@ -25,7 +25,7 @@ resumes when you return.
 
 ## Requirements
 
-- Android 8.0 or later, with Google Play services (used by the QR code scanner)
+- Android 8.0 or later, with Google Play services for the QR code scanner
 - A Soracom account with an Arc vSIM
 - To list sent data and to change SIM settings from the app: a group with the
   Soracom Air metadata service and Soracom Harvest Data turned on

@@ -6,8 +6,8 @@ English | [日本語](recording.ja.md)
 
 The record button on the home screen starts and stops sending. Tap [Start]: the
 app sends the first record as soon as the sensors have their first values, then
-one at each interval, and the button shows the time until the next one ([Sends in
-00:42]). Tap [Stop] to stop. While the vSIM is not connected, nothing is sent;
+one at each interval, and the button shows the time until the next one, as in [Sends in
+00:42]. Tap [Stop] to stop. While the vSIM is not connected, nothing is sent;
 the interval is kept, and sending continues once it reconnects.
 
 If the app cannot start, it says why: [Nothing to send] when no sensor is
@@ -37,4 +37,4 @@ Without them, the home screen shows what to set up instead. [Nothing sent yet]
 means no data has been stored for this vSIM.
 
 Data sent before Harvest Data was turned on is not listed. Data in other formats is
-listed as the binary parser decoded it ([Telemetry](telemetry.md#binary-parser)).
+listed as the binary parser decoded it. See [Telemetry](telemetry.md#binary-parser).

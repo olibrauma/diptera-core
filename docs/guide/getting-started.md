@@ -63,7 +63,7 @@ the vSIM is connected and the group is ready; otherwise, see
 **vSIMs are not saved on the phone.** When the app is closed, the vSIM is gone and
 must be added again. A vSIM added from a QR code can be added again by scanning the
 same QR code. For a vSIM created from a key pair, export its connection config as a
-QR code before closing the app ([Settings] > [Connection config] > [Export]).
+QR code with [Settings] > [Connection config] > [Export] before closing the app.
 The QR code contains the private key; keep it out of sight of others.
 <!-- /slot: vsim-storage -->
 

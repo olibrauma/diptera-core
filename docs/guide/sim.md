@@ -15,7 +15,7 @@ the screen closes.
 
 The Eject screen shows the vSIM by its name, or by its public key until the name is read, with its SIM ID. To remove it
 from the app, use the <!-- icon: delete -->Remove button on its row. This deletes only the vSIM's
-connection config, keys included, saved on this phone. The SIM in your Soracom account is not terminated,
+connection config saved on this phone, keys included. The SIM in your Soracom account is not terminated,
 and its status does not change. To use it again, scan its QR code.
 
 <!-- slot: vsim-switching -->
@@ -28,7 +28,7 @@ and its status does not change. To use it again, scan its QR code.
 | Line | Operator ID, SIM ID | View |
 | Line | Details | View the speed class, plan, status, and other details |
 | Manage | Name | Rename the SIM |
-| Manage | Tags | Add, edit, and delete tags (the key `name` is reserved for the name) |
+| Manage | Tags | Add, edit, and delete tags. The key `name` is reserved for the name |
 | Manage | Group | View the group and its settings, change the group, or leave it |
 | Manage | Termination | Set the expiry and the action on expiry, termination protection, and termination |
 
@@ -51,9 +51,9 @@ requires the console.
 
 ## Session
 
-[Session] shows whether the SIM is online, the current session (session ID,
-creation time, VPG ID, region, the vSIM's IP address, gateways, and DNS) and recent
-sessions. Older sessions may not appear. [Disconnect session] briefly interrupts
+[Session] shows whether the SIM is online, the current session, and recent
+sessions. Session information includes the session ID, creation time, VPG ID,
+region, the vSIM's IP address, gateways, and DNS. Older sessions may not appear. [Disconnect session] briefly interrupts
 the connection; in rare cases it cannot reconnect.
 
 ## Confirmations

@@ -79,6 +79,12 @@ Android's settings. A table that lists a screen's items names them in its headin
 and needs no brackets. Keep a bracket from running into a parenthesis, which
 Markdown reads as a link: `[Settings] (the gear at the top right)`.
 
+Do not add to a sentence in parentheses. Write the detail into the sentence, or give
+it a sentence of its own: not "the connection config (keys included)" but "the
+connection config, keys included"; not "(see [Plans](plans.md))" but "See
+[Plans](plans.md)." Parentheses stay only where the app's own words have them and
+where an abbreviation is introduced, as in "virtual SIM (vSIM)".
+
 Set a note apart with GitHub's alert syntax: `> [!NOTE]` for something worth knowing,
 and `> [!WARNING]` for what can cost money or lose data.
 

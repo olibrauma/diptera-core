@@ -32,8 +32,8 @@ Each item shows its key and the range of its values. A few notes:
   positioning items cannot be selected. If location access is denied when you
   start recording, the app sends without location; if location is all there is to
   send, it does not start.
-- [Altitude] and [Bearing] may be missing from a fix (for example, bearing
-  while stationary).
+- [Altitude] and [Bearing] may be missing from a fix. For example, a fix taken
+  while stationary has no bearing.
 - [Temperature] is the battery temperature, not the air around the phone.
 - [Battery] is sent as -1 while charging. [Signal] is 0 to 4, and -1 when out
   of service.
@@ -42,7 +42,7 @@ Each item shows its key and the range of its values. A few notes:
 
 ### Interval
 
-The time between records, from 10 seconds to 86,400 seconds (24 hours). Enter the
+The time between records, from 10 seconds to 86,400 seconds, which is 24 hours. Enter the
 number of seconds; the app shows it in hours, minutes, and seconds.
 
 <!-- slot: exact-interval -->
@@ -52,9 +52,9 @@ number of seconds; the app shows it in hours, minutes, and seconds.
 
 | Setting | Choices |
 |---|---|
-| [Format] | JSON, CBOR, or MessagePack (some devices also offer Binary) |
+| [Format] | JSON, CBOR, or MessagePack. Some devices also offer Binary |
 | [Protocol] | UDP, TCP, or HTTP |
-| [Endpoint] | Decided by the protocol: Soracom Unified Endpoint (`uni.soracom.io`) |
+| [Endpoint] | Decided by the protocol: Soracom Unified Endpoint at `uni.soracom.io` |
 
 When a device offers only one format or protocol, it is shown but cannot be
 changed.
@@ -66,7 +66,7 @@ format and protocol:
 
 | Format and protocol | Binary parser |
 |---|---|
-| JSON over HTTP | Not needed (turn it off) |
+| JSON over HTTP | Not needed. Turn it off |
 | JSON over UDP or TCP | `@json` |
 | CBOR | `@cbor` |
 | MessagePack | `@msgpack` |
