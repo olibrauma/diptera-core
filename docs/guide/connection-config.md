@@ -42,8 +42,9 @@ public key to copy.
 ## Exporting as a QR code
 
 [Export the connection config as a QR code] shows the configuration as a QR code,
-for adding the vSIM again or on another device. [Show black on white and brighten
-the screen] makes it easier to scan.
+for adding the vSIM again or on another device. If it does not scan, tap the QR
+code: it turns black on white, and the screen goes to full brightness. Tap it again
+to return to normal.
 
 > [!WARNING]
 > The QR code contains the private key. Show it only where no one else can see it,
